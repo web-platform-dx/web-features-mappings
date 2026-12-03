@@ -1771,6 +1771,7 @@
   },
   "fedcm": {
     "chrome": [
+      "https://issues.chromium.org/issues/571139092",
       "https://issues.chromium.org/issues/521864267",
       "https://issues.chromium.org/510015140",
       "https://issues.chromium.org/issues/498749613",
@@ -2427,6 +2428,11 @@
   "grid-animation": {
     "chrome": [
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
+    ]
+  },
+  "grid-lanes": {
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "hanging-punctuation": {
@@ -3425,9 +3431,6 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
-    ],
-    "firefox": [
-      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
