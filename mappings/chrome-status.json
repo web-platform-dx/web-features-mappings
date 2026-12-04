@@ -5926,7 +5926,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-02 21:54:55.220386"
+        "when": "2026-12-04 13:09:11.103711"
       }
     }
   ],
@@ -9594,17 +9594,19 @@
   ],
   "gpc": [
     {
-      "id": 5137324344213504,
-      "name": "Global Privacy Control",
-      "summary": "Implementation of Global Privacy Control (GPC) signal to enable users to communicate their preference for privacy protection across websites. This feature implements the W3C GPC specification (https://github.com/w3c/gpc/blob/main/explainer.md) and includes: (1) a user preference setting to enable the Global Privacy Control signal, (2) automatic transmission of the Sec-GPC HTTP header with a value of \"1\" on all outgoing requests when enabled, and (3) JavaScript API exposure via the navigator.globalPrivacyControl property allowing websites to detect the user's GPC preference. When enabled, this signal indicates the user's request to limit the sale or sharing of their personal information with third parties.\n\n",
-      "motivation": "The signal is already implemented by other browsers and Chrome should catch-up with this privacy setting. This year California signed a bill under the CCPA/CPRA that obligates the browsers to provide ability to communicate do-not-sell-or-share preference before 2027.\nCurrently, Chrome allows to send GPC header only via an extension which may be not sufficient to be compliant with the bill.",
-      "url": "https://chromestatus.com/feature/5137324344213504",
-      "bug-url": "https://issues.chromium.org/issues/40745270",
-      "spec-link": "https://w3c.github.io/gpc",
-      "explainer-links": [],
+      "id": 6471593202155520,
+      "name": "Global Privacy Control in Chrome",
+      "summary": "Starting in Chrome 157, eligible users now have a new privacy setting in Chrome to send an opt-out request to websites regarding the use of their data.\nWhen the setting is enabled by a user, Chrome appends the  Sec-GPC: 1  HTTP header to outgoing network requests and sets the  navigator.globalPrivacyControl = true  to client-side scripts. This enables websites to programmatically read and detect the user's opt-out request using standard Global Privacy Control (GPC) specifications.\n",
+      "motivation": "This enables websites to programmatically read and detect the user's opt-out request using standard Global Privacy Control (GPC) specifications.",
+      "url": "https://chromestatus.com/feature/6471593202155520",
+      "bug-url": "https://crbug.com/40745270",
+      "spec-link": "https://www.w3.org/TR/gpc",
+      "explainer-links": [
+        "https://github.com/w3c/gpc/blob/main/explainer.md"
+      ],
       "updated": {
-        "by": "mcczarny@gmail.com",
-        "when": "2026-01-02 10:04:32.203651"
+        "by": "ajiteshch@google.com",
+        "when": "2026-12-04 15:29:42.008968"
       }
     }
   ],
@@ -12429,8 +12431,8 @@
         "https://github.com/Igalia/explainers/blob/main/css/line-clamp/README.md"
       ],
       "updated": {
-        "by": "crushworth@google.com",
-        "when": "2026-12-03 08:37:15.733968"
+        "by": "abotella@igalia.com",
+        "when": "2026-12-03 17:48:06.030549"
       }
     }
   ],
@@ -17436,7 +17438,7 @@
       ],
       "updated": {
         "by": "monicach@microsoft.com",
-        "when": "2026-12-02 10:14:16.605381"
+        "when": "2026-12-03 22:47:53.892687"
       }
     },
     {
@@ -19574,12 +19576,12 @@
       "summary": "The blink implementation of name matches was based on the flat tree. The CSS working group resolved to make it loosely matched (tree-scope based).  \n\nhttps://github.com/w3c/csswg-drafts/issues/13974\n\nThe rationale is to be consistent with name scoping rules for other features like view transitions, and to reduce opportunities for leaking shadow DOM internals.\n\nThis was fixed as part of Interop 2026 for scroll-driven animations, but remains behind the experimental flag CSSTreeScopedScrollTimeline.\n\nScroll-driven animations now ship on Firefox and Safari with tree-scoped timelines.\n\nThere is a low risk of a name that previously matched for a timeline, no longer matching.  A usecounter was added (CSSTimelineTreeScopeMismatch) to catch the number of mismatches. This number has remained virtually zero with a brief spike affecting 1.8e-8% of page loads.  The mismatch is due a timeline declared inside shadowDOM being used by an animation outside the shadowDOM, which is no longer permitted per spec.\n",
       "motivation": null,
       "url": "https://chromestatus.com/feature/5097864555528192",
-      "bug-url": null,
-      "spec-link": null,
+      "bug-url": "http://crbug.com/593089827",
+      "spec-link": "https://www.w3.org/TR/scroll-animations-1/#timeline-scoping",
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-02 15:08:18.002852"
+        "when": "2026-12-04 10:21:20.821895"
       }
     },
     {
@@ -22764,12 +22766,12 @@
       "summary": "Updates SVG arc path flag (large_arc_flag and sweep_flag) interpolation so that any non-zero interpolated value is treated as true, rather than only values greater than 0.5. This aligns Chromium with the SVG specification and with Firefox and Safari. Developers creating SVG path animations can expect consistent arc interpolation behavior across browsers.",
       "motivation": null,
       "url": "https://chromestatus.com/feature/5168559834660864",
-      "bug-url": null,
+      "bug-url": "https://issues.chromium.org/issues/514531762",
       "spec-link": null,
       "explainer-links": [],
       "updated": {
         "by": "sahir.vellani@microsoft.com",
-        "when": "2026-12-03 08:34:15.494818"
+        "when": "2026-12-03 20:40:52.913947"
       }
     },
     {
@@ -24789,7 +24791,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-02 08:41:50.577496"
+        "when": "2026-12-03 18:20:44.258503"
       }
     },
     {
@@ -28435,6 +28437,20 @@
   ],
   "webrtc": [
     {
+      "id": 6213843624787968,
+      "name": "Convert RTCIceCandidatePair from dictionary to interface",
+      "summary": "Converts RTCIceCandidatePair from a plain dictionary object to an interface with stable object identity. Repeated calls to RTCIceTransport.getSelectedCandidatePair() now return the same RTCIceCandidatePair instance while the selected pair is unchanged, enabling direct equality comparisons (===) and instanceof checks across calls and with upcoming ICE candidate pair events. Because local and remote are now prototype getters rather than own properties, Object.keys() returns an empty array and JSON.stringify() returns \"{}\" when called on an RTCIceCandidatePair.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/6213843624787968",
+      "bug-url": "https://g-issues.chromium.org/issues/350927786",
+      "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcicecandidatepair",
+      "explainer-links": [],
+      "updated": {
+        "by": "kron@google.com",
+        "when": "2026-12-03 22:37:04.455752"
+      }
+    },
+    {
       "id": 5177374353260544,
       "name": "WebRTC Encoded Source",
       "summary": "The RTCPeerConnection API allows encoding raw audio and video and send it to a remote peer. Raw audio and video are provided via a MediaStreamTrack, which usually carries media from cameras, microphones, screen captures and other sources.\n\nIn some cases, applications are interested in inserting encoded media directly into the peer connection:\n* The application wants to use a custom encoder instead of the internal encoder of the peer connection. This custom encoder could be a WebCodecs encoder, a WASM encoder or any other kind supplied by the application. \n* The application wants to use encoded data already available from another source such as another peer connection (e.g., to forward frames), or a file.\n\nThis proposal adds a new API to inject encoded frames directly into an RTCRtpSender from an RTCPeerConnection.",
@@ -31280,7 +31296,7 @@
       ],
       "updated": {
         "by": "jaeone@google.com",
-        "when": "2026-11-30 16:14:07.246329"
+        "when": "2026-12-03 19:11:40.727115"
       }
     }
   ],
@@ -31510,7 +31526,7 @@
       ],
       "updated": {
         "by": "jfernandez@igalia.com",
-        "when": "2026-12-01 13:17:55.213745"
+        "when": "2026-12-03 18:20:35.049269"
       }
     }
   ],

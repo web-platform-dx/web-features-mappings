@@ -2252,8 +2252,11 @@
       "url": "https://github.com/WebKit/standards-positions/issues/70",
       "position": "blocked",
       "concerns": [
+        "compatibility",
         "interoperability",
-        "privacy"
+        "privacy",
+        "security",
+        "use cases"
       ]
     }
   ],

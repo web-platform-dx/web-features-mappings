@@ -587,6 +587,12 @@
       "url": "https://github.com/web-platform-dx/developer-signals/issues/446#issuecomment-3591754763"
     }
   ],
+  "reporting-integrity-violations": [
+    {
+      "description": "PCI dss 4.1 compliant use of remote scripts (hash based tamper protection)\nI'd want a way to detect whether or not these scripts break in the end-user browsers.",
+      "url": "https://github.com/web-platform-dx/developer-signals/issues/580#issuecomment-7408528036"
+    }
+  ],
   "rhythmic-sizing": [
     {
       "description": "My main use case is a grid of product cards. The card titles differ in height and are never a multiple of `rlh`, because they have a line height of their own and the text varies in length, wrapping to a different number of lines. As a result, the product descriptions and specs end up shifted off the baseline grid of the body text by a different distance in every card. In other words, plain text in neighbouring cards is misaligned. Designers and project managers often ask to do something about it, but nothing can be done about it without JS, which makes the interface janky and sluggish (and because of that the rhythm has to be given up).\n\nBut cards are not the only use case. Here are a few more:\n\n- multi-column layout (rarely, but I do have to resort to it);\n- long-form text simply always looks better when the text itself, the headings, images, quotes, lists and everything else follow the same rhythm;\n- for Japanese and Chinese typography, rhythm is not mere decoration;\n- EPUB with two pages displayed side by side badly needs these properties too.",

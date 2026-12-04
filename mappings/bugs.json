@@ -883,13 +883,7 @@
       "https://crbug.com/1413922"
     ],
     "firefox": [
-      "https://bugzil.la/1882979",
-      "https://bugzil.la/1918013",
-      "https://bugzil.la/1917963",
-      "https://bugzil.la/1917974",
-      "https://bugzil.la/1917965",
-      "https://bugzil.la/1917979",
-      "https://bugzil.la/1917982"
+      "https://bugzil.la/1882979"
     ]
   },
   "compression-streams": {
@@ -2409,7 +2403,7 @@
   },
   "gpc": {
     "chrome": [
-      "https://issues.chromium.org/issues/40745270"
+      "https://crbug.com/40745270"
     ]
   },
   "gradients": {
@@ -2428,11 +2422,6 @@
   "grid-animation": {
     "chrome": [
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
-    ]
-  },
-  "grid-lanes": {
-    "firefox": [
-      "https://bugzil.la/1981604"
     ]
   },
   "hanging-punctuation": {
@@ -3431,6 +3420,9 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
+    ],
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -4505,6 +4497,11 @@
       "https://bugzil.la/1836588"
     ]
   },
+  "random-item": {
+    "firefox": [
+      "https://bugzil.la/2096356"
+    ]
+  },
   "rcap": {
     "firefox": [
       "https://bugzil.la/1740584"
@@ -4882,6 +4879,7 @@
   },
   "scroll-driven-animations": {
     "chrome": [
+      "http://crbug.com/593089827",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1074052",
       "http://crbug.com/1023424"
     ],
@@ -5509,6 +5507,7 @@
   },
   "svg": {
     "chrome": [
+      "https://issues.chromium.org/issues/514531762",
       "https://crbug.com/482223009",
       "https://issues.chromium.org/issues/374010056",
       "https://issues.chromium.org/issues/40589293",
@@ -6644,6 +6643,7 @@
   },
   "webrtc": {
     "chrome": [
+      "https://g-issues.chromium.org/issues/350927786",
       "https://crbug.com/532190488",
       "http://crbug.com/553274713",
       "https://issues.chromium.org/issues/546181655",
@@ -6779,8 +6779,7 @@
       "https://issues.chromium.org/u/1/issues/416080492",
       "https://issues.chromium.org/issues/41492543",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1259886",
-      "https://bugs.chromium.org/p/chromium/issues/detail?id=1011392",
-      "https://crbug.com/41492543"
+      "https://bugs.chromium.org/p/chromium/issues/detail?id=1011392"
     ]
   },
   "webusb": {

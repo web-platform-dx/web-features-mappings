@@ -1282,6 +1282,11 @@
       "shortname": "rfc6265bis"
     }
   ],
+  "corner": [
+    {
+      "shortname": "css-borders-4"
+    }
+  ],
   "corner-shape": [
     {
       "shortname": "css-borders-4"
@@ -1427,7 +1432,13 @@
   ],
   "customized-built-in-elements": [
     {
+      "shortname": "geolocation-element"
+    },
+    {
       "shortname": "html"
+    },
+    {
+      "shortname": "install-element"
     }
   ],
   "data": [
@@ -2124,6 +2135,11 @@
       "shortname": "selectors-4"
     }
   ],
+  "focus-without-user-activation": [
+    {
+      "shortname": "html"
+    }
+  ],
   "font-display": [
     {
       "shortname": "css-fonts-4"
@@ -2775,6 +2791,11 @@
       "shortname": "css-values-4"
     }
   ],
+  "ident-function": [
+    {
+      "shortname": "css-values-5"
+    }
+  ],
   "idle-detection": [
     {
       "shortname": "idle-detection"
@@ -3047,6 +3068,11 @@
   "insertable-streams": [
     {
       "shortname": "mediacapture-transform"
+    }
+  ],
+  "install": [
+    {
+      "shortname": "install-element"
     }
   ],
   "interaction": [
