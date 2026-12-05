@@ -5916,8 +5916,8 @@
     {
       "id": 6015941766807552,
       "name": "CSSOM View geometry utilities",
-      "summary": "The API exposes getBoxQuads(), convertQuadFromNode(), convertRectFromNode(), and convertPointFromNode() on Document, Element, Text, and CSSPseudoElement so authors can obtain and convert precise DOM geometry using standard DOMPoint, DOMRect, and DOMQuad objects.",
-      "motivation": "Web authors currently do not have a standard native API for getting precise box geometry and converting points, rects, and quads between DOM nodes after layout, scrolling, fragmentation, writing modes, and CSS transforms have been applied.\n\nApplications that need this today, such as visual editors, inspection tools, custom selection UI, and overlay systems, usually approximate the result in JavaScript by walking ancestor chains, reading layout data, and composing transform matrices. These polyfills are costly when repeated for many elements, are easy to get subtly wrong, and cannot always match the browser’s layout and painting behavior.\n\nGeometryUtils exposes this geometry through standard DOMPoint, DOMRect, and DOMQuad objects, allowing authors to ask the engine for the same kind of coordinate-space conversion that is already needed internally for layout, hit testing, painting, and developer tooling.\n\nConcrete motivating use cases include visual editor and inspection tools that draw live overlays for many selected elements, including deeply nested custom elements, shadow DOM, transformed content, and generated pseudo-elements. Examples of tools in this space include web-component designers, page builders, browser extensions such as VisBug, and custom design/inspection overlays in developer applications.",
+      "summary": "The API exposes getBoxQuads(), convertQuadFromNode(), convertRectFromNode(), and convertPointFromNode() on Element, Text, and Document so authors can obtain and convert precise DOM geometry using standard DOMPoint, DOMRect, and DOMQuad objects.",
+      "motivation": "Web authors currently do not have a standard native API for getting precise box geometry and converting points, rects, and quads between DOM nodes after layout, scrolling, fragmentation, writing modes, and CSS transforms have been applied.\n\nApplications that need this today, such as visual editors, inspection tools, custom selection UI, and overlay systems, usually approximate the result in JavaScript by walking ancestor chains, reading layout data, and composing transform matrices. These polyfills are costly when repeated for many elements, are easy to get subtly wrong, and cannot always match the browser’s layout and painting behavior.\n\nGeometryUtils exposes this geometry through standard DOMPoint, DOMRect, and DOMQuad objects, allowing authors to ask the engine for the same kind of coordinate-space conversion that is already needed internally for layout, hit testing, painting, and developer tooling.\n\nConcrete motivating use cases include visual editor and inspection tools that draw live overlays for many selected elements, including deeply nested custom elements, shadow DOM, and transformed content. Examples of tools in this space include web-component designers, page builders, browser extensions such as VisBug, and custom design/inspection overlays in developer applications.",
       "url": "https://chromestatus.com/feature/6015941766807552",
       "bug-url": "https://issues.chromium.org/issues/427918516",
       "spec-link": "https://drafts.csswg.org/cssom-view/#the-geometryutils-interface",
@@ -5926,7 +5926,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-04 13:09:11.103711"
+        "when": "2026-12-04 22:30:32.407992"
       }
     }
   ],
@@ -9605,8 +9605,8 @@
         "https://github.com/w3c/gpc/blob/main/explainer.md"
       ],
       "updated": {
-        "by": "ajiteshch@google.com",
-        "when": "2026-12-04 15:29:42.008968"
+        "by": "nstaritskaya@google.com",
+        "when": "2026-12-04 23:20:03.553186"
       }
     }
   ],
