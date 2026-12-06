@@ -9606,7 +9606,7 @@
       ],
       "updated": {
         "by": "nstaritskaya@google.com",
-        "when": "2026-12-04 23:20:03.553186"
+        "when": "2026-12-05 19:52:55.213161"
       }
     }
   ],
@@ -14962,6 +14962,22 @@
     }
   ],
   "notifications": [
+    {
+      "id": 5171292356608000,
+      "name": "Navigation URLs for web notifications",
+      "summary": "Web apps can specify the URL to open when a user clicks a notification or one of its action buttons. A notification can take the user directly to an order, a calendar event, or a conversation without running a JavaScript click handler.",
+      "motivation": "Today, a site that wants a notification click to open an order or a calendar event has to handle the click in JavaScript. With navigate, the site can put the destination URL on the notification or action button and let the browser open it. Notifications and actions without a navigation URL keep their existing click behavior.",
+      "url": "https://chromestatus.com/feature/5171292356608000",
+      "bug-url": "https://issues.chromium.org/issues/593984052",
+      "spec-link": "https://notifications.spec.whatwg.org/#activating-a-notification",
+      "explainer-links": [
+        "https://developer.mozilla.org/en-US/docs/Web/API/Notification/navigate#examples"
+      ],
+      "updated": {
+        "by": "roshan@chromium.org",
+        "when": "2026-12-06 15:47:53.651838"
+      }
+    },
     {
       "id": 5863296436666368,
       "name": "Notification attribution for PWAs on macOS",
