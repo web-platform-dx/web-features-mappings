@@ -1801,6 +1801,27 @@
       "question": "forms",
       "subQuestion": "forms_pain_points_features",
       "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+      "question": "usage",
+      "subQuestion": "css_missing_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.3.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
+      "question": "interactions",
+      "subQuestion": "interactions_pain_points",
+      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.11.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points_features",
+      "question": "interactions",
+      "subQuestion": "interactions_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points_features.freeform.allEditions.1.buckets.12.entity"
     }
   ],
   "dialog": [
@@ -3059,6 +3080,13 @@
       "question": "forms",
       "subQuestion": "forms_pain_points_features",
       "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+      "question": "usage",
+      "subQuestion": "css_missing_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.0.buckets.15.entity"
     }
   ],
   "customizable-select": [
@@ -3208,13 +3236,6 @@
       "question": "usage",
       "subQuestion": "css_missing_features",
       "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.3.nestedBuckets.0.nestedBuckets.0.entity"
-    },
-    {
-      "name": "State of CSS 2026",
-      "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
-      "question": "usage",
-      "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.24.nestedBuckets.0.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -4504,6 +4525,13 @@
       "question": "forms",
       "subQuestion": "forms_pain_points_features",
       "path": "dataAPI.surveys.state_of_html.html2026.forms.forms_pain_points_features.freeform.allEditions.0.buckets.4.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+      "question": "usage",
+      "subQuestion": "css_missing_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.0.buckets.21.entity"
     }
   ],
   "input-range": [
@@ -7303,7 +7331,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#css_general_pain_points",
       "question": "usage",
       "subQuestion": "css_general_pain_points",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_general_pain_points.freeform.allEditions.1.buckets.13.nestedBuckets.1.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_general_pain_points.freeform.allEditions.1.buckets.13.nestedBuckets.0.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -7414,7 +7442,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.18.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.17.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -7702,7 +7730,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.19.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.20.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -7767,14 +7795,14 @@
       "url": "https://2026.stateofcss.com/en-US/other_features/#other_features_pain_points",
       "question": "other_features",
       "subQuestion": "other_features_pain_points",
-      "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points.freeform.allEditions.1.buckets.8.nestedBuckets.0.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points.freeform.allEditions.1.buckets.8.entity"
     },
     {
       "name": "State of CSS 2026",
       "url": "https://2026.stateofcss.com/en-US/other_features/#other_features_pain_points_features",
       "question": "other_features",
       "subQuestion": "other_features_pain_points_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points_features.freeform.allEditions.1.buckets.4.nestedBuckets.0.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.other_features.other_features_pain_points_features.freeform.allEditions.1.buckets.4.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -7934,7 +7962,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.15.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.13.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -8001,7 +8029,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.13.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.11.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -8073,7 +8101,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.4.nestedBuckets.1.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.16.nestedBuckets.1.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -8151,6 +8179,13 @@
     },
     {
       "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
+      "question": "usage",
+      "subQuestion": "favorite_new_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.23.entity"
+    },
+    {
+      "name": "State of CSS 2026",
       "url": "https://2026.stateofcss.com/en-US/features/#reading_list",
       "question": "reading_list",
       "subQuestion": "reading_list",
@@ -8183,6 +8218,29 @@
       "question": "colors",
       "subQuestion": "colors_pain_points",
       "path": "dataAPI.surveys.state_of_css.css2025.colors.colors_pain_points.freeform.allEditions.0.buckets.15.entity"
+    }
+  ],
+  "filter": [
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/usage/#css_missing_features",
+      "question": "usage",
+      "subQuestion": "css_missing_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.css_missing_features.freeform.allEditions.1.buckets.12.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/shapes_graphics/#shapes_graphics_pain_points",
+      "question": "shapes_graphics",
+      "subQuestion": "shapes_graphics_pain_points",
+      "path": "dataAPI.surveys.state_of_css.css2026.shapes_graphics.shapes_graphics_pain_points.freeform.allEditions.0.buckets.12.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/shapes_graphics/#shapes_graphics_pain_points_features",
+      "question": "shapes_graphics",
+      "subQuestion": "shapes_graphics_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.shapes_graphics.shapes_graphics_pain_points_features.freeform.allEditions.0.buckets.2.entity"
     }
   ],
   "color-mix": [
@@ -8997,36 +9055,13 @@
       "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points_features.freeform.allEditions.1.buckets.4.nestedBuckets.0.entity"
     }
   ],
-  "view-transitions": [
-    {
-      "name": "State of CSS 2026",
-      "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
-      "question": "usage",
-      "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.5.entity"
-    },
-    {
-      "name": "State of CSS 2026",
-      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
-      "question": "interactions",
-      "subQuestion": "interactions_pain_points",
-      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.1.entity"
-    },
-    {
-      "name": "State of CSS 2026",
-      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points_features",
-      "question": "interactions",
-      "subQuestion": "interactions_pain_points_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points_features.freeform.allEditions.1.buckets.2.entity"
-    }
-  ],
   "starting-style": [
     {
       "name": "State of CSS 2026",
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.11.nestedBuckets.0.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.12.nestedBuckets.0.entity"
     }
   ],
   "corner-shape": [
@@ -9035,7 +9070,7 @@
       "url": "https://2026.stateofcss.com/en-US/usage/#favorite_new_features",
       "question": "usage",
       "subQuestion": "favorite_new_features",
-      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.14.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.usage.favorite_new_features.freeform.allEditions.1.buckets.15.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -9679,6 +9714,15 @@
       "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.1.buckets.9.entity"
     }
   ],
+  "float-clear": [
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/layout/#layout_pain_points_features",
+      "question": "layout",
+      "subQuestion": "layout_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.0.buckets.13.entity"
+    }
+  ],
   "calc": [
     {
       "name": "State of CSS 2026",
@@ -9686,6 +9730,15 @@
       "question": "layout",
       "subQuestion": "layout_pain_points_features",
       "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.0.buckets.16.entity"
+    }
+  ],
+  "layout-direction-override": [
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/layout/#layout_pain_points_features",
+      "question": "layout",
+      "subQuestion": "layout_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.layout.layout_pain_points_features.freeform.allEditions.0.buckets.17.entity"
     }
   ],
   "scroll-snap": [
@@ -9762,13 +9815,29 @@
       "path": "dataAPI.surveys.state_of_css.css2024.features.all_features.24.entity"
     }
   ],
+  "view-transitions": [
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
+      "question": "interactions",
+      "subQuestion": "interactions_pain_points",
+      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.1.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points_features",
+      "question": "interactions",
+      "subQuestion": "interactions_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points_features.freeform.allEditions.1.buckets.2.entity"
+    }
+  ],
   "transitions": [
     {
       "name": "State of CSS 2026",
       "url": "https://2026.stateofcss.com/en-US/interactions/#interactions_pain_points",
       "question": "interactions",
       "subQuestion": "interactions_pain_points",
-      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.4.entity"
+      "path": "dataAPI.surveys.state_of_css.css2026.interactions.interactions_pain_points.freeform.allEditions.1.buckets.0.nestedBuckets.5.entity"
     },
     {
       "name": "State of CSS 2026",
@@ -9940,6 +10009,22 @@
       "question": "features",
       "subQuestion": "all_features",
       "path": "dataAPI.surveys.state_of_css.css2024.features.all_features.17.entity"
+    }
+  ],
+  "rgb": [
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/colors/#colors_pain_points",
+      "question": "colors",
+      "subQuestion": "colors_pain_points",
+      "path": "dataAPI.surveys.state_of_css.css2026.colors.colors_pain_points.freeform.allEditions.1.buckets.9.entity"
+    },
+    {
+      "name": "State of CSS 2026",
+      "url": "https://2026.stateofcss.com/en-US/colors/#colors_pain_points_features",
+      "question": "colors",
+      "subQuestion": "colors_pain_points_features",
+      "path": "dataAPI.surveys.state_of_css.css2026.colors.colors_pain_points_features.freeform.allEditions.1.buckets.6.entity"
     }
   ],
   "gradient-interpolation": [
