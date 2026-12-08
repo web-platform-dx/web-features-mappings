@@ -4351,7 +4351,7 @@
     {
       "id": 5199775795380224,
       "name": "Trusted Types support in CSP Embedded Enforcement",
-      "summary": "CSP Embedded Enforcement checks the `require-trusted-types-for` and `trusted-types` directives when determining whether an embedded document satisfies an iframe's required CSP. This allows embedding sites to require Trusted Types protections before an embedded document loads.",
+      "summary": "CSP Embedded Enforcement checks the `require-trusted-types-for` and `trusted-types` directives when determining whether an embedded document satisfies an iframe's required CSP. This allows embedding sites to require Trusted Types protections before an embedded document loads.\n\n(No separate explainer is planned because this closes a directive gap in existing CSP Embedded Enforcement rather than introducing new API surface; see https://github.com/w3c/webappsec-csp/issues/628.)",
       "motivation": "CSP Embedded Enforcement lets an embedding page require an iframe response to enforce a specified Content Security Policy before it loads. Its subsumption check currently ignores the `require-trusted-types-for` and `trusted-types` directives, so embedders cannot use this mechanism to require Trusted Types protections. Supporting these directives allows embedding applications to verify that embedded content enforces the required Trusted Types restrictions before loading.\n\nNote: No separate explainer is planned because this change does not introduce new API surface. It closes a gap in the existing subsumption check that prevents embedders from requiring and verifying Trusted Types protections on iframe responses.",
       "url": "https://chromestatus.com/feature/5199775795380224",
       "bug-url": "https://issues.chromium.org/issues/40912894",
@@ -4359,7 +4359,7 @@
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-09-08 15:38:31.466296"
+        "when": "2026-12-08 18:37:39.535041"
       }
     },
     {
@@ -5926,7 +5926,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-06 22:22:07.596790"
+        "when": "2026-12-08 17:25:02.281972"
       }
     }
   ],
@@ -9606,7 +9606,7 @@
       ],
       "updated": {
         "by": "nstaritskaya@google.com",
-        "when": "2026-12-05 19:52:55.213161"
+        "when": "2026-12-08 18:49:16.762552"
       }
     }
   ],
@@ -12432,7 +12432,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-03 17:48:06.030549"
+        "when": "2026-12-08 11:56:51.926214"
       }
     }
   ],
@@ -14975,7 +14975,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-07 09:10:06.964770"
+        "when": "2026-12-08 18:19:18.406301"
       }
     },
     {
@@ -17454,7 +17454,7 @@
       ],
       "updated": {
         "by": "monicach@microsoft.com",
-        "when": "2026-12-03 22:47:53.892687"
+        "when": "2026-12-08 18:18:06.965574"
       }
     },
     {
@@ -19597,7 +19597,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-06 20:47:51.565647"
+        "when": "2026-12-08 12:55:06.512302"
       }
     },
     {
@@ -21370,6 +21370,22 @@
   ],
   "shared-workers": [
     {
+      "id": 5195921611685888,
+      "name": "Dedicated workers in shared workers",
+      "summary": "A shared worker can use new Worker() to start a dedicated worker. This lets two tabs share a worker that delegates expensive tasks to a child. If one tab closes, the other can keep using the same child worker. This applies to classic and module workers.",
+      "motivation": "A shared worker can coordinate work for several tabs. Today, an app that needs a dedicated worker for a CPU-intensive task has to ask a tab to create one. Closing that tab can interrupt work that other tabs still need. Letting the shared worker create the child gives it the right lifetime.",
+      "url": "https://chromestatus.com/feature/5195921611685888",
+      "bug-url": "https://issues.chromium.org/issues/40695450",
+      "spec-link": "https://html.spec.whatwg.org/multipage/workers.html#dedicated-workers-and-the-worker-interface",
+      "explainer-links": [
+        "https://groups.google.com/a/chromium.org/g/blink-dev/c/KZx0i3e5nZM"
+      ],
+      "updated": {
+        "by": "roshan@chromium.org",
+        "when": "2026-12-08 18:42:17.618319"
+      }
+    },
+    {
       "id": 6265472244514816,
       "name": "SharedWorker on Android",
       "summary": "For a long time, SharedWorker has been disabled on Android due to concerns about its unpredictable process lifecycle. We believed that SharedWorker instances might terminate unexpectedly, without noticing to users or web developers, which we considered unacceptable.\r\n\r\nHowever, a recent discussion on GitHub (https://github.com/whatwg/html/issues/11205) suggests that the unpredictable nature of SharedWorker's process lifecycle might not be as significant an issue as we once thought. Based on this, we plan to re-enable SharedWorker on Android while simultaneously investigating this behavior to ensure a stable and reliable experience.",
@@ -22783,11 +22799,11 @@
       "motivation": null,
       "url": "https://chromestatus.com/feature/5168559834660864",
       "bug-url": "https://issues.chromium.org/issues/514531762",
-      "spec-link": null,
+      "spec-link": "https://svgwg.org/svg2-draft/paths.html#TheDProperty",
       "explainer-links": [],
       "updated": {
         "by": "sahir.vellani@microsoft.com",
-        "when": "2026-12-07 10:00:50.780343"
+        "when": "2026-12-08 18:01:26.888257"
       }
     },
     {
@@ -24807,7 +24823,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-03 18:20:44.258503"
+        "when": "2026-12-08 13:03:23.170666"
       }
     },
     {
@@ -29449,7 +29465,7 @@
       ],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-07 15:56:10.401596"
+        "when": "2026-12-08 09:57:01.810287"
       }
     },
     {
@@ -31302,7 +31318,7 @@
     {
       "id": 5106126157905920,
       "name": "Translator API on Android",
-      "summary": "Exposes the Translator JavaScript Web API on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The TranslatorAPIAllowed enterprise policy (https://chromeenterprise.google/policies/translator-api-allowed/) is supported on Android to disable the API and prevent model downloads.",
+      "summary": "Chrome 161 exposes the [Translator JavaScript Web API](https://developer.chrome.com/docs/ai/translator-api) on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The [TranslatorAPIAllowed](https://chromeenterprise.google/policies/translator-api-allowed/) enterprise policy is supported on Android to disable the API and prevent model downloads.",
       "motivation": "Lets mobile web apps translate text locally with low latency and offline support, pairing with the Language Detector API shipped on Chrome for Android in M157.",
       "url": "https://chromestatus.com/feature/5106126157905920",
       "bug-url": "https://crbug.com/428227642",
@@ -31311,8 +31327,8 @@
         "https://github.com/webmachinelearning/translation-api"
       ],
       "updated": {
-        "by": "jaeone@google.com",
-        "when": "2026-12-07 17:34:27.694497"
+        "by": "elmirakalali@google.com",
+        "when": "2026-12-08 18:05:18.742738"
       }
     }
   ],
@@ -31542,7 +31558,7 @@
       ],
       "updated": {
         "by": "jfernandez@igalia.com",
-        "when": "2026-12-06 19:59:33.469637"
+        "when": "2026-12-07 23:36:12.006062"
       }
     }
   ],
