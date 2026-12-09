@@ -2028,6 +2028,11 @@
       "https://issues.chromium.org/issues/42203953"
     ]
   },
+  "flow-start-flow-end": {
+    "chrome": [
+      "https://issues.chromium.org/issues/555299635"
+    ]
+  },
   "focus-events": {
     "chrome": [
       "https://g-issues.chromium.org/issues/41484175"
@@ -2424,6 +2429,11 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
     ]
   },
+  "grid-lanes": {
+    "firefox": [
+      "https://bugzil.la/1981604"
+    ]
+  },
   "hanging-punctuation": {
     "chrome": [
       "https://crbug.com/41491716"
@@ -2439,6 +2449,7 @@
   },
   "has": {
     "chrome": [
+      "https://crbug.com/40883305",
       "https://crbug.com/669058"
     ]
   },
@@ -2972,6 +2983,12 @@
       "https://issues.chromium.org/u/1/issues/434977727"
     ]
   },
+  "iterator-includes": {
+    "chrome": [
+      "https://issues.chromium.org/issues/504886973",
+      "https://issues.chromium.org/issues/465715798"
+    ]
+  },
   "iterator-methods": {
     "chrome": [
       "https://bugs.chromium.org/p/v8/issues/detail?id=13558"
@@ -3420,9 +3437,6 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
-    ],
-    "firefox": [
-      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -4880,6 +4894,7 @@
   },
   "scroll-driven-animations": {
     "chrome": [
+      "https://crbug.com/595135556",
       "http://crbug.com/593089827",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1074052",
       "http://crbug.com/1023424"
@@ -5483,6 +5498,7 @@
   "supports": {
     "chrome": [
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1255685",
+      "https://crbug.com/40237358",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=979041",
       "http://crbug.com/140487",
       "https://crbug.com/40244647"
@@ -5571,6 +5587,11 @@
       "https://bugs.chromium.org/p/v8/issues/detail?id=4447",
       "https://bugs.chromium.org/p/v8/issues/detail?id=3502",
       "https://code.google.com/p/v8/issues/detail?id=2158"
+    ]
+  },
+  "symbols-function": {
+    "chrome": [
+      "https://issues.chromium.org/issues/40747844"
     ]
   },
   "system-color": {
@@ -6244,6 +6265,7 @@
   },
   "web-audio": {
     "chrome": [
+      "https://crbug.com/40140417",
       "https://crbug.com/40637820",
       "https://issues.chromium.org/issues/374805121",
       "https://crbug.com/41495720",
@@ -6645,6 +6667,7 @@
   },
   "webrtc": {
     "chrome": [
+      "https://crbug.com/595147448",
       "https://g-issues.chromium.org/issues/350927786",
       "https://crbug.com/532190488",
       "http://crbug.com/553274713",

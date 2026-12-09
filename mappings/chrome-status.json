@@ -4819,7 +4819,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-11-25 20:39:59.947352"
+        "when": "2026-12-09 19:50:38.959698"
       }
     },
     {
@@ -4840,14 +4840,14 @@
       "id": 5070067395067904,
       "name": "Customizable select multiple dropdown",
       "summary": "This feature adds base appearance for the select element when it is a multi-select dropdown: <select multiple size=1>. This is the last rendering mode of the select element to get base appearance, since we already shipped base appearance for single-select dropdown <select> and base appearance for single and multi-select listboxes <select size=4> and <select multiple>.\n\nThe CSS opt in is the same as customizable single-select:\nselect, ::picker(select) {\n  appearance: base-select\n}",
-      "motivation": null,
+      "motivation": "Customizable select didn't cover all of its different modes, including listboxes and multi-select, when it initially was launched. Single and multi select listboxes have since been launched as well, and this feature covers the last mode.",
       "url": "https://chromestatus.com/feature/5070067395067904",
-      "bug-url": null,
-      "spec-link": null,
+      "bug-url": "https://issues.chromium.org/issues/357649033",
+      "spec-link": "https://github.com/whatwg/html/pull/12069",
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-04-16 20:09:30.686675"
+        "when": "2026-12-09 19:50:57.029120"
       }
     },
     {
@@ -5926,7 +5926,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-08 17:25:02.281972"
+        "when": "2026-12-09 21:00:59.461756"
       }
     }
   ],
@@ -9606,7 +9606,7 @@
       ],
       "updated": {
         "by": "nstaritskaya@google.com",
-        "when": "2026-12-08 18:49:16.762552"
+        "when": "2026-12-09 16:18:43.686034"
       }
     }
   ],
@@ -9755,12 +9755,12 @@
       "summary": "Make :has() unforgiving - ':has()' will be invalid if there is an invalid selector in its argument.\r\n\r\nCSSWG issue resolution: https://github.com/w3c/csswg-drafts/issues/7676#issuecomment-1341347244",
       "motivation": null,
       "url": "https://chromestatus.com/feature/5166714197639168",
-      "bug-url": null,
+      "bug-url": "https://crbug.com/40883305",
       "spec-link": "https://github.com/w3c/csswg-drafts/commit/4756df80dd753095dd1311083840c5c433e953a7",
       "explainer-links": [],
       "updated": {
-        "by": "foolip@google.com",
-        "when": "2025-08-25 15:50:02.003315"
+        "by": "blee@igalia.com",
+        "when": "2026-12-09 05:28:38.793357"
       }
     },
     {
@@ -9775,8 +9775,8 @@
         "https://github.com/Igalia/explainers/tree/main/css/has"
       ],
       "updated": {
-        "by": "foolip@google.com",
-        "when": "2025-08-22 10:34:55.734800"
+        "by": "blee@igalia.com",
+        "when": "2026-12-09 05:34:44.388387"
       }
     }
   ],
@@ -12194,7 +12194,7 @@
       ],
       "updated": {
         "by": "iahouma@google.com",
-        "when": "2026-11-25 15:51:10.579949"
+        "when": "2026-12-09 16:04:55.024208"
       }
     },
     {
@@ -14975,7 +14975,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-08 18:19:18.406301"
+        "when": "2026-12-09 17:55:19.404347"
       }
     },
     {
@@ -17454,7 +17454,7 @@
       ],
       "updated": {
         "by": "monicach@microsoft.com",
-        "when": "2026-12-08 18:18:06.965574"
+        "when": "2026-12-09 19:05:26.835784"
       }
     },
     {
@@ -18982,6 +18982,20 @@
   ],
   "sanitizer": [
     {
+      "id": 5169798320357376,
+      "name": "Add javascriptURLs option to SanitizerConfig and Sanitizer",
+      "summary": "https://github.com/whatwg/html/pull/12898\n\nSanitizer API also sanitizes javascript:-URLs, when they are used for navigation. This was originally done as a side effect of any \"safe\" method that uses Sanitizer, and omittted for any \"unsafe\" method. The HTML standard recently regularized this and made this a developer-selectable option, instead of a side-effect of a particular method.\n\nBehaviour when the option is not used remains the same.\n",
+      "motivation": "Previously, Sanitizer API already supported sanitizing javascript:-URLs, but only for \"safe\" methods. This was awkward if users wanted to use the \"unsafe\" methods for some reason, but still wanted javascript:-URLs removed.\n\nFurther discussion on:\nhttps://github.com/whatwg/html/issues/12686\nhttps://github.com/whatwg/html/pull/12898",
+      "url": "https://chromestatus.com/feature/5169798320357376",
+      "bug-url": null,
+      "spec-link": "https://github.com/whatwg/html/pull/12898",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-09 18:30:47.596845"
+      }
+    },
+    {
       "id": 5814067399491584,
       "name": "Sanitizer API",
       "summary": "The Sanitizer API offers an easy to use and safe by default HTML Sanitizer API, which developers can use to remove content that may execute script from arbitrary, user-supplied HTML content. The goal is to make it easier to build XSS-free web applications.\n\nThis follows previous attempts at establishing a Sanitizer API (https://chromestatus.com/feature/5786893650231296), which we unshipped again (https://chromestatus.com/feature/5115076981293056). The specification has meanwhile progressed and now has widespread support.\n",
@@ -19578,12 +19592,12 @@
       "summary": "The currently shipped blink Implementation does not fully follow the spec.  The CSS working group resolved to make names global by default along with steps for resolving conflicts.\n\nhttps://github.com/w3c/csswg-drafts/issues/12581\n\nRESOLVED: change timeline scoping to be global by default (like anchor names), and have triggers do the same\nRESOLVED: change timeline clash resolution to use last in tree order\nRESOLVED: When multiple elements declare clashing trigger names, the last in tree order wins (matching anchorpos and now timelines)\nRESOLVED: if a name is multiple in one property, last wins; if a name is defined by both event and timeline, event wins (because it's alphabetically earlier)\n\nThese issues have been resolved as part of Interop 2026 for scroll-animations, where the implementation is behind a flag (CSSTimelineScopeGlobal) that is currently marked experimental. This feature has a dependency on tree-scoping timeline names (https://chromestatus.com/feature/5097864555528192), which is also behind an experimental flag (CSSTreeScopedScrollTimeline).",
       "motivation": null,
       "url": "https://chromestatus.com/feature/6259062047113216",
-      "bug-url": null,
-      "spec-link": null,
+      "bug-url": "https://crbug.com/595135556",
+      "spec-link": "https://www.w3.org/TR/scroll-animations-1/#timeline-scoping",
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-02 18:25:34.559649"
+        "when": "2026-12-09 18:29:37.262171"
       }
     },
     {
@@ -21382,7 +21396,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-08 18:42:17.618319"
+        "when": "2026-12-09 18:28:49.070850"
       }
     },
     {
@@ -22734,12 +22748,12 @@
       "summary": "Some functional selectors are parsed forgivingly. (e.g. :is(), :where())\r\n\r\nIf an argument of the functional selectors is unknown or invalid, the argument is dropped but the selector itself is not invalidated.\r\n\r\nTo provide a way of detecting the unknown or invalid arguments in those functional selectors, this feature applies the CSS Working Group issue resolution:\r\n - @supports uses non-forgiving parsing for all selectors\r\n   (https://github.com/w3c/csswg-drafts/issues/7280#issuecomment-1143852187)",
       "motivation": "",
       "url": "https://chromestatus.com/feature/6177049203441664",
-      "bug-url": null,
+      "bug-url": "https://crbug.com/40237358",
       "spec-link": "https://drafts.csswg.org/css-conditional-4/#support-definition-ext",
       "explainer-links": [],
       "updated": {
-        "by": "foolip@google.com",
-        "when": "2025-08-22 12:07:25.163597"
+        "by": "blee@igalia.com",
+        "when": "2026-12-09 05:34:08.308337"
       }
     },
     {
@@ -25765,6 +25779,20 @@
   ],
   "web-audio": [
     {
+      "id": 5121097476472832,
+      "name": "AudioContext async state transitions",
+      "summary": "The Web Audio API spec defines the AudioContext state changes during construction, suspend(), and resume() as asynchronous. As a result, AudioContext.state should read 'suspended' right after an AudioContext is constructed, and 'running' right after suspend() is called on a running context. Firefox and Safari follow the spec, but Chrome changes the state synchronously in the constructor and in suspend(). This feature makes the AudioContext state change asynchronously after construction and after suspend(), matching the spec and the other browsers.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/5121097476472832",
+      "bug-url": "https://crbug.com/40140417",
+      "spec-link": null,
+      "explainer-links": [],
+      "updated": {
+        "by": "blee@igalia.com",
+        "when": "2026-12-09 06:35:12.078990"
+      }
+    },
+    {
       "id": 5078190552907776,
       "name": "WebAudio: Configurable render quantum",
       "summary": "Adds an optional renderSizeHint to AudioContext and OfflineAudioContext. This allows developers to customize the WebAudio render quantum size by passing a specific integer, use the default of 128 frames by omitting the hint or passing \"default\", or request that the User-Agent select an optimal size by specifying \"hardware\".",
@@ -28469,6 +28497,34 @@
   ],
   "webrtc": [
     {
+      "id": 5108483996385280,
+      "name": "Required RTCSessionDescriptionInit.type",
+      "summary": "The RTCSessionDescriptionInit.type must be required according to the WebRTC spec, but it is optional in Blink.\n\nAs part of Interop 2026, we want to make it optional to align with the spec and all other major browser engines.\n\nSince required-ness cannot be controlled via WebIDL we have implemented it in C++ and guard it with a Runtime Enabled Feature that should act as a kill switch once we ship the change. \n\nArguably, this can also be seen as a bug fix guarded by a kill switch.",
+      "motivation": "This is a spec compliance fix in the context of Interop 2026.\nThis change aligns Chrome with the spec and all other major engines.\n",
+      "url": "https://chromestatus.com/feature/5108483996385280",
+      "bug-url": null,
+      "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcsessiondescriptioninit",
+      "explainer-links": [],
+      "updated": {
+        "by": "guidou@google.com",
+        "when": "2026-12-09 22:03:42.775030"
+      }
+    },
+    {
+      "id": 5116347410415616,
+      "name": "Remove RTCError.httpRequestStatusCode",
+      "summary": "Remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException. Instances created by the platform never set the httpRequestStatusCode. Only instances created by the application (we don't have counters, but this should be rare) can set this field. The field does not exist in the WebRTC spec and no other major engines implement this field.\n",
+      "motivation": "As part of Interop 2026, we want to remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException produced by many WebRTC APIs, but the platform never sets this field. The only way to set it is via the RTCError constructor.\n\nThis field is useless and we want to remove it to improve interoperability with other browsers.",
+      "url": "https://chromestatus.com/feature/5116347410415616",
+      "bug-url": "https://crbug.com/595147448",
+      "spec-link": "https://w3c.github.io/webrtc-pc/#rtcerror-interface",
+      "explainer-links": [],
+      "updated": {
+        "by": "guidou@google.com",
+        "when": "2026-12-09 18:28:58.325541"
+      }
+    },
+    {
       "id": 6213843624787968,
       "name": "Convert RTCIceCandidatePair from dictionary to interface",
       "summary": "Converts RTCIceCandidatePair from a plain dictionary object to an interface with stable object identity. Repeated calls to RTCIceTransport.getSelectedCandidatePair() now return the same RTCIceCandidatePair instance while the selected pair is unchanged, enabling direct equality comparisons (===) and instanceof checks across calls and with upcoming ICE candidate pair events. Because local and remote are now prototype getters rather than own properties, Object.keys() returns an empty array and JSON.stringify() returns \"{}\" when called on an RTCIceCandidatePair.",
@@ -28501,15 +28557,15 @@
     {
       "id": 5160724576993280,
       "name": "Deprecate and remove WebRTC peer connection method",
-      "summary": "Starting in Chrome 160, Chrome will remove support for the `RTCPeerConnection.createDTMFSender()` method on Windows, macOS, Linux, ChromeOS, and Android. \n\nThis is a legacy, non-standard method that is obsolete and no longer conforms to the official _Real-time communication for the web_ ([WebRTC](https://webrtc.org/)) standard. Removing it ensures better compatibility and security across different web browsers.\n\n**Before Chrome 160** is deployed, admins should test any internal or third-party web communication applications that rely on WebRTC. For more details on rollout dates, see the [Chromium release schedule](https://chromiumdash.appspot.com/schedule).",
+      "summary": "Chrome 160 no longer supports the `RTCPeerConnection.createDTMFSender()` method on Windows, macOS, Linux, ChromeOS, and Android. \n\nThis is a legacy, non-standard method that is obsolete and no longer conforms to the official _Real-time communication for the web_ ([WebRTC](https://webrtc.org/)) standard. Removing it ensures better compatibility and security across different web browsers.\n\n**Before Chrome 160** is deployed, admins should test any internal or third-party web communication applications that rely on WebRTC. For more details on rollout dates, see the [Chromium release schedule](https://chromiumdash.appspot.com/schedule).",
       "motivation": "This is a legacy and obsolete method that does not exist in the WebRTC spec and the only major engine implementing it is Blink.\n\nRemoving it is part of Interop 2026.",
       "url": "https://chromestatus.com/feature/5160724576993280",
       "bug-url": "http://crbug.com/553274713",
       "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcpeerconnection",
       "explainer-links": [],
       "updated": {
-        "by": "guidou@google.com",
-        "when": "2026-12-07 19:04:20.634689"
+        "by": "siobhankeating@google.com",
+        "when": "2026-12-09 15:07:52.785411"
       }
     },
     {
@@ -28541,7 +28597,7 @@
       ],
       "updated": {
         "by": "philipp.hancke@googlemail.com",
-        "when": "2026-12-07 16:49:37.023643"
+        "when": "2026-12-09 16:11:13.003137"
       }
     },
     {
@@ -29465,7 +29521,7 @@
       ],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-08 09:57:01.810287"
+        "when": "2026-12-08 22:46:04.458408"
       }
     },
     {
@@ -31152,7 +31208,7 @@
       ],
       "updated": {
         "by": "fbeaufort@google.com",
-        "when": "2026-11-25 05:59:19.025051"
+        "when": "2026-12-09 13:46:00.736232"
       }
     }
   ],
@@ -31318,7 +31374,7 @@
     {
       "id": 5106126157905920,
       "name": "Translator API on Android",
-      "summary": "Chrome 161 exposes the [Translator JavaScript Web API](https://developer.chrome.com/docs/ai/translator-api) on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The [TranslatorAPIAllowed](https://chromeenterprise.google/policies/translator-api-allowed/) enterprise policy is supported on Android to disable the API and prevent model downloads.",
+      "summary": "Exposes the Translator JavaScript Web API on Chrome for Android (including Chrome Custom Tabs). Web applications can translate text locally using on-device models without sending page text to cloud endpoints. The [TranslatorAPIAllowed](https://chromeenterprise.google/policies/translator-api-allowed/) enterprise policy is supported on Android to disable the API and prevent model downloads.",
       "motivation": "Lets mobile web apps translate text locally with low latency and offline support, pairing with the Language Detector API shipped on Chrome for Android in M157.",
       "url": "https://chromestatus.com/feature/5106126157905920",
       "bug-url": "https://crbug.com/428227642",
@@ -31327,8 +31383,8 @@
         "https://github.com/webmachinelearning/translation-api"
       ],
       "updated": {
-        "by": "elmirakalali@google.com",
-        "when": "2026-12-08 18:05:18.742738"
+        "by": "siobhankeating@google.com",
+        "when": "2026-12-09 15:45:11.881799"
       }
     }
   ],
@@ -31558,7 +31614,7 @@
       ],
       "updated": {
         "by": "jfernandez@igalia.com",
-        "when": "2026-12-07 23:36:12.006062"
+        "when": "2026-12-09 16:19:48.586315"
       }
     }
   ],
@@ -31577,6 +31633,74 @@
       "updated": {
         "by": "sisidovski@chromium.org",
         "when": "2026-11-18 16:19:44.129844"
+      }
+    }
+  ],
+  "flow-start-flow-end": [
+    {
+      "id": 5069051687731200,
+      "name": "CSS flow-start and flow-end alignment keywords",
+      "summary": "Introduce the flow-start/end keywords as value aliases for the existing flex-start/end keywords as resolved in the CSSWG. These are needed for alignment in the case of placement reversals.\n\nflow-start in CSS Grid-Lanes would indicate the starting edge of the container at which placement begins, which is useful in the case where placement is reversed (`fill-reverse`, `track-reverse`, discussed in this CSSWG issue: [css-grid-3][masonry] item-flow row vs. column in masonry layouts · Issue #12803 · w3c/csswg-drafts).  Because these are acting as value aliases, we expect flex-start/end to follow the logical directions in Grid Lanes, as well, which will expand the definition of these keywords from only applying special behavior in flexbox to applying to any layout mode whose logical start/end is different from its physical start/end.\n\nFor serialization, if either flex-start/end  or flow-start/end  is used, the returned serialized value should be flow-start/end.",
+      "motivation": "In grid-lanes, there is currently no alignment keyword to allow us to align based on the start of content placement when reversal is present; instead, we can only currently use the logical container start/end.  We wanted a keyword that behaves the way flex-start/end does in flexbox containers.  Introducing flow-start/end allows us to align based on content placement start/end, and aliasing it to flex-start/end means that we can have the same keyword used across flexbox, grid, and grid-lanes layout with the same expected behavior.",
+      "url": "https://chromestatus.com/feature/5069051687731200",
+      "bug-url": "https://issues.chromium.org/issues/555299635",
+      "spec-link": "https://github.com/w3c/csswg-drafts/pull/14539",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-09 18:32:04.425739"
+      }
+    }
+  ],
+  "iterator-includes": [
+    {
+      "id": 5205192866922496,
+      "name": "Iterator Includes",
+      "summary": "A TC39 proposal to allow the developer to ask whether an iterator yields a given value. Analogue to `Array.prototype.includes`.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/5205192866922496",
+      "bug-url": "https://issues.chromium.org/issues/504886973",
+      "spec-link": "https://tc39.es/proposal-iterator-includes",
+      "explainer-links": [
+        "https://github.com/tc39/proposal-iterator-includes"
+      ],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-09 18:33:33.709887"
+      }
+    },
+    {
+      "id": 5095183554314240,
+      "name": "Iterator Join",
+      "summary": "A TC39 proposal to add to JavaScript a means to concatenate the contents of an iterator into a string. The `join()` method of Iterator instances is similar to `Array.prototype.join()`: it returns a string that is the concatenation of all elements produced by the iterator, separated by commas or a specified separator string.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/5095183554314240",
+      "bug-url": "https://issues.chromium.org/issues/465715798",
+      "spec-link": "https://tc39.es/proposal-iterator-join",
+      "explainer-links": [
+        "https://github.com/tc39/proposal-iterator-join"
+      ],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-09 18:34:51.851876"
+      }
+    }
+  ],
+  "symbols-function": [
+    {
+      "id": 5146996093616128,
+      "name": "CSS Symbols()",
+      "summary": "The CSS symbols() function lets authors define a counter style inline instead of first declaring a named @counter-style at-rule.\nIt builds an anonymous counter style from a list of string symbols plus an optional counting system (cyclic, numeric, alphabetic, symbolic, or fixed), and is accepted as the counter style in list-style-type, the list-style shorthand, and counter() / counters().",
+      "motivation": "Defining a custom list marker in CSS today requires authoring a named  @counter-style  rule and referencing it by name, which is needlessly verbose for one-off, anonymous markers. The symbols() function lets authors define the same counter style inline, without inventing or managing a global name. It works wherever a counter style is accepted, specifically in list-style-type and the counter()/counters() functions. Gecko has supported symbols() since 2015, but Blink and WebKit have not, so this addresses an important interoperability gap.",
+      "url": "https://chromestatus.com/feature/5146996093616128",
+      "bug-url": "https://issues.chromium.org/issues/40747844",
+      "spec-link": "https://drafts.csswg.org/css-counter-styles-3/#symbols-function",
+      "explainer-links": [
+        "https://developer.mozilla.org/docs/Web/CSS/symbols"
+      ],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-09 18:35:56.410064"
       }
     }
   ]
