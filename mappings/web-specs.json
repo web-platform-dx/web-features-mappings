@@ -689,6 +689,11 @@
       "shortname": "ecmascript"
     }
   ],
+  "bigint-math": [
+    {
+      "shortname": "tc39-bigint-math"
+    }
+  ],
   "bigint64array": [
     {
       "shortname": "ecmascript"
@@ -4746,6 +4751,9 @@
   ],
   "referrer-policy": [
     {
+      "shortname": "SVG2"
+    },
+    {
       "shortname": "html"
     },
     {
@@ -5853,6 +5861,9 @@
   ],
   "tabindex": [
     {
+      "shortname": "SVG2"
+    },
+    {
       "shortname": "html"
     }
   ],
@@ -6116,6 +6127,11 @@
       "shortname": "html"
     }
   ],
+  "textpath": [
+    {
+      "shortname": "SVG2"
+    }
+  ],
   "time": [
     {
       "shortname": "html"
@@ -6366,6 +6382,11 @@
   "user-select": [
     {
       "shortname": "css-ui-4"
+    }
+  ],
+  "usermedia": [
+    {
+      "shortname": "mediacapture-extensions"
     }
   ],
   "var": [
@@ -6885,6 +6906,11 @@
     },
     {
       "shortname": "websockets"
+    }
+  ],
+  "webrtc-diagnostic-logging": [
+    {
+      "shortname": "webrtc-extensions"
     }
   ],
   "webrtc-encoded-transform": [

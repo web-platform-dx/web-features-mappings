@@ -2429,11 +2429,6 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
     ]
   },
-  "grid-lanes": {
-    "firefox": [
-      "https://bugzil.la/1981604"
-    ]
-  },
   "hanging-punctuation": {
     "chrome": [
       "https://crbug.com/41491716"
@@ -2682,8 +2677,7 @@
   },
   "import-maps-multiple": {
     "firefox": [
-      "https://bugzil.la/2095694",
-      "https://bugzil.la/1916277"
+      "https://bugzil.la/2095694"
     ]
   },
   "indexeddb": {
@@ -3437,6 +3431,9 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
+    ],
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -4563,6 +4560,12 @@
       "https://crbug.com/595099",
       "https://crbug.com/619228",
       "http://crbug.com/490608"
+    ],
+    "firefox": [
+      "https://bugzil.la/1761826"
+    ],
+    "firefox_android": [
+      "https://bugzil.la/1761826"
     ]
   },
   "regexp": {
@@ -6667,6 +6670,7 @@
   },
   "webrtc": {
     "chrome": [
+      "https://crrev.com/c/8816042",
       "https://crbug.com/595147448",
       "https://g-issues.chromium.org/issues/350927786",
       "https://crbug.com/532190488",
@@ -6677,7 +6681,6 @@
       "https://crbug.com/461717105",
       "https://issues.webrtc.org/439514253",
       "https://issues.webrtc.org/u/1/issues/450044904",
-      "https://crbug.com/481412281",
       "https://crbug.com/391903235",
       "https://issues.chromium.org/issues/324276557",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1354626",
@@ -6744,6 +6747,11 @@
     ],
     "safari_ios": [
       "https://webkit.org/b/198179"
+    ]
+  },
+  "webrtc-diagnostic-logging": {
+    "chrome": [
+      "https://crbug.com/481412281"
     ]
   },
   "webrtc-encoded-transform": {

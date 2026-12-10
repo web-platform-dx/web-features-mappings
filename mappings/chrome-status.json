@@ -4819,7 +4819,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-09 19:50:38.959698"
+        "when": "2026-12-10 17:44:11.815593"
       }
     },
     {
@@ -4847,7 +4847,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-09 19:50:57.029120"
+        "when": "2026-12-10 17:40:22.590783"
       }
     },
     {
@@ -5926,7 +5926,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-09 21:00:59.461756"
+        "when": "2026-12-10 16:58:55.526962"
       }
     }
   ],
@@ -12182,6 +12182,20 @@
       }
     },
     {
+      "id": 5888755098583040,
+      "name": "Prompt API on Android",
+      "summary": "Exposes the Prompt JavaScript Web APIs on Chrome for Android (Clank). This allows web applications to send natural language requests to mobile devices using fast, privacy-preserving, and offline-capable on-device machine learning models without relying on cloud endpoints or increasing site download size.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/5888755098583040",
+      "bug-url": null,
+      "spec-link": null,
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-10 13:00:16.695294"
+      }
+    },
+    {
       "id": 6325545693478912,
       "name": "Prompt API Sampling Mode",
       "summary": "Allows developers to configure language model output variety and creativity in the Prompt API using high-level samplingMode presets. Instead of exposing raw numerical parameters like topK and temperature that vary unpredictably across models, developers can choose semantic presets ranging from \"most-predictable\" for deterministic extraction to \"most-creative\" for open-ended brainstorming. The browser maps these presets to optimal sampling hyperparameters for the underlying model, providing developers with reliable response tuning while preserving cross-browser interoperability.\n\nenum LanguageModelSamplingMode {\n  \"most-predictable\",      // For strict consistency/factual extraction\n  \"predictable\",           // For highly focused outputs\n  \"slightly-predictable\",  // For moderately focused, consistent outputs\n  \"balanced\",              // The default state for standard prompting\n  \"slightly-creative\",     // For moderately varied, expressive outputs\n  \"creative\",              // For tasks favoring variety over strict facts\n  \"most-creative\"          // For maximum token diversity and brainstorming\n};\n\nThis feature is an enhancement of the Prompt API (https://chromestatus.com/feature/5134603979063296).\n",
@@ -14975,7 +14989,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-09 17:55:19.404347"
+        "when": "2026-12-10 20:26:15.340105"
       }
     },
     {
@@ -19597,7 +19611,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-09 18:29:37.262171"
+        "when": "2026-12-10 17:44:43.814625"
       }
     },
     {
@@ -19611,7 +19625,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-08 12:55:06.512302"
+        "when": "2026-12-10 08:37:09.449149"
       }
     },
     {
@@ -25785,11 +25799,11 @@
       "motivation": null,
       "url": "https://chromestatus.com/feature/5121097476472832",
       "bug-url": "https://crbug.com/40140417",
-      "spec-link": null,
+      "spec-link": "https://webaudio.github.io/web-audio-api/#AudioContext",
       "explainer-links": [],
       "updated": {
         "by": "blee@igalia.com",
-        "when": "2026-12-09 06:35:12.078990"
+        "when": "2026-12-10 05:31:29.520685"
       }
     },
     {
@@ -28499,15 +28513,15 @@
     {
       "id": 5108483996385280,
       "name": "Required RTCSessionDescriptionInit.type",
-      "summary": "The RTCSessionDescriptionInit.type must be required according to the WebRTC spec, but it is optional in Blink.\n\nAs part of Interop 2026, we want to make it optional to align with the spec and all other major browser engines.\n\nSince required-ness cannot be controlled via WebIDL we have implemented it in C++ and guard it with a Runtime Enabled Feature that should act as a kill switch once we ship the change. \n\nArguably, this can also be seen as a bug fix guarded by a kill switch.",
+      "summary": "The RTCSessionDescriptionInit.type must be required according to the WebRTC spec, but it is optional in Blink.\n\nAs part of Interop 2026, we want to make it required to align with the spec and all other major browser engines.\n\nSince required-ness cannot be controlled via WebIDL we have implemented it in C++ and guard it with a Runtime Enabled Feature that should act as a kill switch once we ship the change. \n\nArguably, this can also be seen as a bug fix guarded by a kill switch.",
       "motivation": "This is a spec compliance fix in the context of Interop 2026.\nThis change aligns Chrome with the spec and all other major engines.\n",
       "url": "https://chromestatus.com/feature/5108483996385280",
-      "bug-url": null,
+      "bug-url": "https://crrev.com/c/8816042",
       "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcsessiondescriptioninit",
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-09 22:03:42.775030"
+        "when": "2026-12-10 22:55:30.962169"
       }
     },
     {
@@ -28521,7 +28535,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-09 18:28:58.325541"
+        "when": "2026-12-10 08:36:24.255982"
       }
     },
     {
@@ -28654,22 +28668,6 @@
       "updated": {
         "by": "ssilkin@chromium.org",
         "when": "2025-12-15 10:18:37.891540"
-      }
-    },
-    {
-      "id": 5091582546149376,
-      "name": "WebRTC Diagnostic Logging API",
-      "summary": "The Real-time Communication for the Web ([WebRTC](https://webrtc.org/)) Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.\n\nAdmins can enable diagnostic logs with the enterprise policy [WebRtcDiagnosticLogCollectionAllowedForOrigins](https://chromeenterprise.google/policies/#WebRtcDiagnosticLogCollectionAllowedForOrigins).",
-      "motivation": "WebRTC applications often encounter complex connectivity or media quality issues that are difficult to reproduce in local environments. To debug these issues in production, sometimes it is helpful for developers to have access to internal state and performance metrics. This also applies to issues in the user agent.\n\nThe WebRTC Web Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.",
-      "url": "https://chromestatus.com/feature/5091582546149376",
-      "bug-url": "https://crbug.com/481412281",
-      "spec-link": "https://w3c.github.io/webrtc-extensions/#diagnostic-logging",
-      "explainer-links": [
-        "https://github.com/WICG/webrtc-diagnostic-logging/blob/main/explainer.md"
-      ],
-      "updated": {
-        "by": "guidou@google.com",
-        "when": "2026-10-21 15:18:17.669503"
       }
     },
     {
@@ -29521,7 +29519,7 @@
       ],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-08 22:46:04.458408"
+        "when": "2026-12-10 20:46:06.885050"
       }
     },
     {
@@ -31701,6 +31699,24 @@
       "updated": {
         "by": "daniel@ddbeck.com",
         "when": "2026-12-09 18:35:56.410064"
+      }
+    }
+  ],
+  "webrtc-diagnostic-logging": [
+    {
+      "id": 5091582546149376,
+      "name": "WebRTC Diagnostic Logging API",
+      "summary": "The Real-time Communication for the Web ([WebRTC](https://webrtc.org/)) Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.\n\nAdmins can enable diagnostic logs with the enterprise policy [WebRtcDiagnosticLogCollectionAllowedForOrigins](https://chromeenterprise.google/policies/#WebRtcDiagnosticLogCollectionAllowedForOrigins).",
+      "motivation": "WebRTC applications often encounter complex connectivity or media quality issues that are difficult to reproduce in local environments. To debug these issues in production, sometimes it is helpful for developers to have access to internal state and performance metrics. This also applies to issues in the user agent.\n\nThe WebRTC Web Diagnostic Logging API allows authorized web applications to trigger the collection of WebRTC diagnostic data so that it can be used for local debugging. It also allows an application to share the WebRTC diagnostic data with the user agent vendor, subject to user authorization, with the purpose of providing information that can help fix bugs in or improve the user agent.",
+      "url": "https://chromestatus.com/feature/5091582546149376",
+      "bug-url": "https://crbug.com/481412281",
+      "spec-link": "https://w3c.github.io/webrtc-extensions/#diagnostic-logging",
+      "explainer-links": [
+        "https://github.com/WICG/webrtc-diagnostic-logging/blob/main/explainer.md"
+      ],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-10 17:30:51.528374"
       }
     }
   ]
