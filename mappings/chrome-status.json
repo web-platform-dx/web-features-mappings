@@ -4351,15 +4351,15 @@
     {
       "id": 5199775795380224,
       "name": "Trusted Types support in CSP Embedded Enforcement",
-      "summary": "CSP Embedded Enforcement checks the `require-trusted-types-for` and `trusted-types` directives when determining whether an embedded document satisfies an iframe's required CSP. This allows embedding sites to require Trusted Types protections before an embedded document loads.\n\n(No separate explainer is planned because this closes a directive gap in existing CSP Embedded Enforcement rather than introducing new API surface; see https://github.com/w3c/webappsec-csp/issues/628.)",
+      "summary": "Sites that enforce Trusted Types to prevent DOM XSS often embed third-party or separately deployed apps in `<iframe>`s, and use CSP Embedded Enforcement (`<iframe csp=\"...\">`) to require those embedded documents to enforce a baseline Content Security Policy before loading. Today, CSP Embedded Enforcement's subsumption check ignores `require-trusted-types-for` and `trusted-types`. For example, with `<iframe src=\"https://embedded.example/app\" csp=\"require-trusted-types-for 'script'; trusted-types app-policy\">`, Chromium currently ignores those directives and loads the frame even if the response omits Trusted Types. This feature extends CSP Embedded Enforcement subsumption to check both directives in the browser process before committing, blocking non-conforming frames (unless they opt in via `Allow-CSP-From`) and inheriting the requirement to nested iframes. (No separate explainer is planned because this closes a directive gap in existing CSP Embedded Enforcement rather than introducing new API surface; see https://github.com/w3c/webappsec-cspee/pull/36 and https://github.com/w3c/webappsec-csp/issues/628 for problem overview and examples.)",
       "motivation": "CSP Embedded Enforcement lets an embedding page require an iframe response to enforce a specified Content Security Policy before it loads. Its subsumption check currently ignores the `require-trusted-types-for` and `trusted-types` directives, so embedders cannot use this mechanism to require Trusted Types protections. Supporting these directives allows embedding applications to verify that embedded content enforces the required Trusted Types restrictions before loading.\n\nNote: No separate explainer is planned because this change does not introduce new API surface. It closes a gap in the existing subsumption check that prevents embedders from requiring and verifying Trusted Types protections on iframe responses.",
       "url": "https://chromestatus.com/feature/5199775795380224",
       "bug-url": "https://issues.chromium.org/issues/40912894",
-      "spec-link": "https://w3c.github.io/webappsec-cspee/#subsume-policy,https://github.com/w3c/webappsec-cspee/pull/36",
+      "spec-link": "https://github.com/w3c/webappsec-cspee/pull/36",
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-12-08 18:37:39.535041"
+        "when": "2026-12-11 23:01:50.459602"
       }
     },
     {
@@ -4819,7 +4819,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-10 17:44:11.815593"
+        "when": "2026-12-11 13:52:57.752149"
       }
     },
     {
@@ -4847,7 +4847,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-10 17:40:22.590783"
+        "when": "2026-12-11 13:57:22.370399"
       }
     },
     {
@@ -12446,7 +12446,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-08 11:56:51.926214"
+        "when": "2026-12-11 12:42:25.203997"
       }
     }
   ],
@@ -14989,7 +14989,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-10 20:26:15.340105"
+        "when": "2026-12-11 16:30:50.991712"
       }
     },
     {
@@ -17468,7 +17468,7 @@
       ],
       "updated": {
         "by": "monicach@microsoft.com",
-        "when": "2026-12-09 19:05:26.835784"
+        "when": "2026-12-11 23:22:28.351683"
       }
     },
     {
@@ -19611,7 +19611,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-10 17:44:43.814625"
+        "when": "2026-12-11 13:34:04.660842"
       }
     },
     {
@@ -19625,7 +19625,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-10 08:37:09.449149"
+        "when": "2026-12-11 13:40:17.785626"
       }
     },
     {
@@ -21410,7 +21410,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-09 18:28:49.070850"
+        "when": "2026-12-11 16:35:44.137004"
       }
     },
     {
@@ -28521,21 +28521,21 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-10 22:55:30.962169"
+        "when": "2026-12-11 13:31:44.165469"
       }
     },
     {
       "id": 5116347410415616,
-      "name": "Remove RTCError.httpRequestStatusCode",
-      "summary": "Remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException. Instances created by the platform never set the httpRequestStatusCode. Only instances created by the application (we don't have counters, but this should be rare) can set this field. The field does not exist in the WebRTC spec and no other major engines implement this field.\n",
+      "name": "Deprecate and Remove RTCError.httpRequestStatusCode",
+      "summary": "Deprecate and Remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException. Instances created by the platform never set the httpRequestStatusCode. Only instances created by the application (we don't have counters, but this should be rare) can set this field. The field does not exist in the WebRTC spec and no other major engines implement this field.\n\nOur plan is to deprecate in M162 and remove in M165.",
       "motivation": "As part of Interop 2026, we want to remove the httpRequestStatusCode field from RTCError and RTCErrorInit.\n\nRTCError is a DOMException produced by many WebRTC APIs, but the platform never sets this field. The only way to set it is via the RTCError constructor.\n\nThis field is useless and we want to remove it to improve interoperability with other browsers.",
       "url": "https://chromestatus.com/feature/5116347410415616",
       "bug-url": "https://crbug.com/595147448",
       "spec-link": "https://w3c.github.io/webrtc-pc/#rtcerror-interface",
       "explainer-links": [],
       "updated": {
-        "by": "guidou@google.com",
-        "when": "2026-12-10 08:36:24.255982"
+        "by": "caseydwyer@google.com",
+        "when": "2026-12-11 21:24:52.074928"
       }
     },
     {
@@ -29519,7 +29519,7 @@
       ],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-10 20:46:06.885050"
+        "when": "2026-12-11 13:38:11.163189"
       }
     },
     {
@@ -31206,7 +31206,7 @@
       ],
       "updated": {
         "by": "fbeaufort@google.com",
-        "when": "2026-12-09 13:46:00.736232"
+        "when": "2026-12-11 23:30:13.436188"
       }
     }
   ],
