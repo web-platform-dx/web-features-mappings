@@ -21410,7 +21410,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-11 16:35:44.137004"
+        "when": "2026-12-12 17:52:17.424267"
       }
     },
     {
@@ -31717,6 +31717,22 @@
       "updated": {
         "by": "daniel@ddbeck.com",
         "when": "2026-12-10 17:30:51.528374"
+      }
+    }
+  ],
+  "smil-svg-animations": [
+    {
+      "id": 5143730880380928,
+      "name": "SVG: <mpath> can reference basic shapes",
+      "summary": "The href of an SVG <mpath> element can reference any shape element (<circle>, <ellipse>, <line>, <polygon>, <polyline>, <rect>), not only <path>. An <animateMotion> with such an <mpath> moves its target along the shape's equivalent path. Until now Chrome only resolved <path> targets, so an <mpath> pointing at another shape did not define a motion path.",
+      "motivation": "The SVG Animations specification lets the <mpath> href reference a <path> or any shape element. Chrome only accepted <path>. Firefox has accepted any shape since version 83. Authors who want an element to follow a circle or a rectangle that is already in the document had to duplicate it as path data for Chrome. This change removes that difference.",
+      "url": "https://chromestatus.com/feature/5143730880380928",
+      "bug-url": "https://issues.chromium.org/issues/592730629",
+      "spec-link": "https://svgwg.org/specs/animations/#MPathElementHrefAttribute",
+      "explainer-links": [],
+      "updated": {
+        "by": "louis.deleuil@gmail.com",
+        "when": "2026-12-12 12:04:00.810634"
       }
     }
   ]
