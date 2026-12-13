@@ -8061,15 +8061,15 @@
     {
       "id": 5173684820115456,
       "name": "CSS fit-content() function for sizing properties",
-      "summary": "Implements the fit-content(<length-percentage>) value for width, height, min-width, max-width, min-height, and max-height properties, as well as flex-basis as defined by the CSS Box Sizing Module Level 3.\n\nIt resolves as min(max-content, max(min-content, <length-percentage>)), clamping an element's size between its min-content and max-content while targeting the specified length or percentage.\n\nThis gives developers explicit control over content-based sizing without relying on the available space, unlike the fit-content keyword which always uses the stretch size as its target.",
+      "summary": "Adds the fit-content(length-percentage) function to width, height, min-width, max-width, min-height, max-height, their logical equivalents, and flex-basis, as defined in CSS Box Sizing Module Level 4. It sizes the box like the fit-content keyword, but uses the argument as the target size instead of the available space: max(min-content, min(max-content, stretch(X))), where X is the argument. This lets developers size a box from its content, clamped between min-content and max-content around a specific length or percentage.",
       "motivation": "The fit-content keyword exists but always clamps against the available space. When developers need to clamp an element's size between its min-content and max-content using a specific length or percentage instead of the available space, there is no CSS-native way to express this.",
       "url": "https://chromestatus.com/feature/5173684820115456",
       "bug-url": "https://issues.chromium.org/issues/40847362",
-      "spec-link": "https://drafts.csswg.org/css-sizing-3/#funcdef-width-fit-content",
+      "spec-link": "https://drafts.csswg.org/css-sizing-4/#funcdef-width-fit-content",
       "explainer-links": [],
       "updated": {
         "by": "jj@chromium.org",
-        "when": "2026-05-22 23:36:44.332027"
+        "when": "2026-12-13 16:35:15.289127"
       }
     }
   ],
