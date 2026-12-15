@@ -4359,7 +4359,7 @@
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-12-11 23:01:50.459602"
+        "when": "2026-12-14 11:48:40.195677"
       }
     },
     {
@@ -4819,7 +4819,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-11 13:52:57.752149"
+        "when": "2026-12-14 09:40:13.803991"
       }
     },
     {
@@ -4847,7 +4847,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-11 13:57:22.370399"
+        "when": "2026-12-14 09:40:28.935244"
       }
     },
     {
@@ -14989,7 +14989,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-11 16:30:50.991712"
+        "when": "2026-12-14 10:11:53.437838"
       }
     },
     {
@@ -19611,7 +19611,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-11 13:34:04.660842"
+        "when": "2026-12-14 09:39:58.451290"
       }
     },
     {
@@ -21410,7 +21410,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-12 17:52:17.424267"
+        "when": "2026-12-14 18:02:02.828361"
       }
     },
     {
@@ -22820,6 +22820,20 @@
     }
   ],
   "svg": [
+    {
+      "id": 5142356289519616,
+      "name": "SVG image sizing with preserveAspectRatio=\"none\"",
+      "summary": "This feature uses the width and height of an SVG image for its natural size, and its viewBox for its aspect ratio, even when the root <svg> element has preserveAspectRatio=\"none\". This follows what Firefox and Safari already do.\n\nPreviously, if the width or height was missing, or it was a percentage, Chrome did not give these images a natural size or aspect ratio: background-size: contain stretched them over the whole area, and an <img> without a size got the default size of 300x150. After this change, pages that want these images to stretch over the whole background area, as before, can set background-size: 100% 100%.\n\nInline <svg> elements are not affected.",
+      "motivation": "In SVG 2, the natural size and aspect ratio of an image do not depend on preserveAspectRatio. The natural size comes from width and height, and the aspect ratio comes either from width and height, or from the viewBox. The preserveAspectRatio attribute controls only how the drawing fills the box of the image.\n\nChrome currently does not follow these rules when the root <svg> element of an SVG image has preserveAspectRatio=\"none\" and its width or height is missing or a percentage. In that case, Chrome treats the image as if it did not have a natural size or a natural aspect ratio. This affects CSS backgrounds and masks, <img> elements and canvas.\n\nFirefox and Safari keep the natural size and aspect ratio of these images, as SVG 2 describes. Safari has done so since Safari 27.0, released in September 2026.\n\nFor example, take an SVG with viewBox=\"0 0 100 400\", preserveAspectRatio=\"none\" and no width or height. As a background in a 500x500 box with background-size: contain and background-repeat: no-repeat, Firefox and Safari render it at 125x500, which keeps the 1:4 ratio of the viewBox. Chrome stretches it to 500x500.\n\nDevelopers can get the same result in all browsers by setting the size explicitly. In the above example, this would be: background-size: 125px 500px.",
+      "url": "https://chromestatus.com/feature/5142356289519616",
+      "bug-url": "https://issues.chromium.org/issues/40898537",
+      "spec-link": "https://www.w3.org/TR/SVG2/coords.html#SizingSVGInCSS",
+      "explainer-links": [],
+      "updated": {
+        "by": "felipeerias@igalia.com",
+        "when": "2026-12-15 00:39:19.168135"
+      }
+    },
     {
       "id": 5168559834660864,
       "name": "SVG Arc Path: flag interpolation threshold",
@@ -24851,7 +24865,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-08 13:03:23.170666"
+        "when": "2026-12-14 22:01:50.213197"
       }
     },
     {
@@ -28521,7 +28535,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-11 13:31:44.165469"
+        "when": "2026-12-14 18:00:42.243205"
       }
     },
     {
@@ -30750,17 +30764,17 @@
     {
       "id": 5200904761507840,
       "name": "Creating always-on-top windows",
-      "summary": "Allows website to open a popup in an always-on-top window by setting the `alwaysOnTop` option in window.open(). When set to true, the browser requests that the operating system keep the newly created window pinned above other non-always-on-top windows, enabling fully standalone, always-on-top utility windows that can outlive the tab that opened them. This requires the window-management permission.",
+      "summary": "Allows a website to open a standalone popup window that stays above other non-always-on-top windows by passing `alwaysOnTop=true` in `window.open()`, and adds a read-only `window.alwaysOnTopPopup` boolean attribute on `Window` to reflect whether a top-level popup is pinned on top. Unlike Document Picture-in-Picture, the popup has an independent lifecycle and can outlive or navigate independently of its opener tab. Always-on-top elevation requires the `window-management` permission (and permissions policy) and silently falls back to a standard popup when ungranted or unsupported.",
       "motivation": "Currently, web applications cannot create standalone, independent windows that stay above other desktop applications. While the Document Picture-in-Picture API does allow for always-on-top windows, they are strictly tied to the lifecycle of the initiating tab and close automatically if that tab navigates or closes.",
       "url": "https://chromestatus.com/feature/5200904761507840",
       "bug-url": "https://issues.chromium.org/issues/546631275",
-      "spec-link": "https://www.w3.org/TR/window-management",
+      "spec-link": "https://w3c.github.io/window-management/#concept-always-on-top-popup-window",
       "explainer-links": [
         "https://github.com/w3c/window-management/blob/main/EXPLAINER_always_on_top.md"
       ],
       "updated": {
         "by": "steimel@chromium.org",
-        "when": "2026-08-28 22:12:54.534490"
+        "when": "2026-12-14 22:46:21.160933"
       }
     },
     {
@@ -31206,7 +31220,7 @@
       ],
       "updated": {
         "by": "fbeaufort@google.com",
-        "when": "2026-12-11 23:30:13.436188"
+        "when": "2026-12-15 00:11:31.871962"
       }
     }
   ],
@@ -31612,7 +31626,7 @@
       ],
       "updated": {
         "by": "jfernandez@igalia.com",
-        "when": "2026-12-09 16:19:48.586315"
+        "when": "2026-12-14 19:33:32.301863"
       }
     }
   ],
@@ -31733,6 +31747,45 @@
       "updated": {
         "by": "louis.deleuil@gmail.com",
         "when": "2026-12-12 12:04:00.810634"
+      }
+    }
+  ],
+  "template-for": [
+    {
+      "id": 5150585446858752,
+      "name": "Support SVG and MathML <template for> patch targets",
+      "summary": "Allow <template for> content patching to target SVG and MathML elements by parsing the template contents in the namespace inherited from its patch target (HTML, SVG, or MathML), per WHATWG HTML PR #13389. Replaces the temporary HTMLPatchingOnlyHTMLTarget restriction with spec-defined parser safety boundaries (disallowing customized built-in <template> elements, MathML <annotation-xml> targets, and MathML text integration points; ignoring foreign HTML breakout tokens without popping open elements; and stopping foreign end-tag recovery at <template> boundaries).",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/5150585446858752",
+      "bug-url": "https://issues.chromium.org/issues/431374376",
+      "spec-link": "https://html.spec.whatwg.org/multipage/scripting.html#template-content-namespace",
+      "explainer-links": [
+        "https://github.com/WICG/declarative-partial-updates/blob/main/patching-explainer.md#patching-into-svg-and-mathml-foreign-content"
+      ],
+      "updated": {
+        "by": "nrosenthal@chromium.org",
+        "when": "2026-12-14 22:18:12.270374"
+      }
+    }
+  ],
+  "url-referrer-policy": [
+    {
+      "id": 5161680020045824,
+      "name": "Restrict CSS url() referrer-policy() modifier by the base referrer policy",
+      "summary": "Restricts the CSS url() referrer-policy() request URL modifier so that it can only make a subresource request's referrer policy stricter than (or as strict as) the base referrer policy (the referrer policy that would be applied without referrer-policy()) and can never loosen it. Modifiers that tighten the base policy (such as referrer-policy(no-referrer)) continue to work as before.",
+      "motivation": "CSS URL request modifiers (https://chromestatus.com/feature/5111997147512832, shipped in Chrome 150) allow CSS url() functions to specify a referrer-policy() modifier for subresources (images, @font-face fonts, @import style sheets, and external SVG resources). Per the current CSS Values 5 draft, this modifier unconditionally overwrites the request's referrer policy.\n\nThis unconditional overwrite lets CSS values—including inline style attributes and third-party style sheets—loosen a document's or style sheet's Referrer-Policy and potentially send the full URL in the Referer header. Unlike HTML elements or JavaScript, CSS is often less trusted or permitted in sanitized HTML where attributes such as referrerpolicy are stripped while inline styles are allowed, creating an unintended referrer-leakage risk (https://github.com/w3c/csswg-drafts/issues/14872, https://issues.chromium.org/issues/513521611).\n\nRestricting referrer-policy() by the base referrer policy ensures that CSS can only tighten—never loosen—the referrer policy that would otherwise apply, while preserving legitimate privacy-enhancing uses such as referrer-policy(no-referrer).\n\nThe restriction applies to the initial request; Referrer-Policy response headers on redirects continue to update the policy for subsequent redirects starting from the restricted referrer.",
+      "url": "https://chromestatus.com/feature/5161680020045824",
+      "bug-url": "https://issues.chromium.org/issues/513521611",
+      "spec-link": "https://drafts.csswg.org/css-values-5/#typedef-request-url-modifier-referrer-policy-modifier",
+      "explainer-links": [
+        "https://github.com/w3c/csswg-drafts/issues/14872",
+        "https://github.com/w3c/csswg-drafts/pull/14873",
+        "https://github.com/w3c/webappsec-referrer-policy/pull/180",
+        "https://github.com/whatwg/fetch/pull/1980"
+      ],
+      "updated": {
+        "by": "hiroshige@chromium.org",
+        "when": "2026-12-15 01:37:43.373831"
       }
     }
   ]

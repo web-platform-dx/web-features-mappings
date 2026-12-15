@@ -2429,11 +2429,6 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
     ]
   },
-  "grid-lanes": {
-    "firefox": [
-      "https://bugzil.la/1981604"
-    ]
-  },
   "hanging-punctuation": {
     "chrome": [
       "https://crbug.com/41491716"
@@ -3436,6 +3431,9 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
+    ],
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -5535,6 +5533,7 @@
   },
   "svg": {
     "chrome": [
+      "https://issues.chromium.org/issues/40898537",
       "https://issues.chromium.org/issues/514531762",
       "https://crbug.com/482223009",
       "https://issues.chromium.org/issues/374010056",
@@ -5643,6 +5642,9 @@
     ]
   },
   "template-for": {
+    "chrome": [
+      "https://issues.chromium.org/issues/431374376"
+    ],
     "firefox": [
       "https://bugzil.la/2083283"
     ]
@@ -5999,6 +6001,9 @@
     ]
   },
   "url-referrer-policy": {
+    "chrome": [
+      "https://issues.chromium.org/issues/513521611"
+    ],
     "firefox": [
       "https://bugzil.la/2047129",
       "https://bugzil.la/2038424"
