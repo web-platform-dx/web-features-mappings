@@ -576,6 +576,7 @@
   },
   "border-shape": {
     "chrome": [
+      "https://issues.chromium.org/issues/590217342",
       "https://issues.chromium.org/issues/370041145"
     ],
     "firefox": [
@@ -2129,6 +2130,7 @@
   },
   "font-loading": {
     "chrome": [
+      "https://issues.chromium.org/issues/477568263",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1416842",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=674539",
       "http://crbug.com/392075",
@@ -2427,6 +2429,11 @@
   "grid-animation": {
     "chrome": [
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
+    ]
+  },
+  "grid-lanes": {
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "hanging-punctuation": {
@@ -2989,6 +2996,9 @@
     ]
   },
   "iterator-zip-zipkeyed": {
+    "chrome": [
+      "https://issues.chromium.org/issues/465357675"
+    ],
     "safari": [
       "https://webkit.org/b/303246"
     ],
@@ -3431,9 +3441,6 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
-    ],
-    "firefox": [
-      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -4643,6 +4650,11 @@
   "reporting-crashes": {
     "chrome": [
       "https://issues.chromium.org/issues/358611259"
+    ]
+  },
+  "reporting-crashes-storage": {
+    "chrome": [
+      "https://issues.chromium.org/issues/400432195"
     ]
   },
   "reporting-integrity-violations": {
@@ -5943,6 +5955,7 @@
   },
   "ua-client-hints": {
     "chrome": [
+      "https://crbug.com/572021036",
       "https://issues.chromium.org/issues/385161047",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1430051",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1288837",
@@ -6269,6 +6282,7 @@
   },
   "web-animations-iterationcomposite": {
     "chrome": [
+      "https://issues.chromium.org/issues/41133485",
       "https://crbug.com/41133485"
     ],
     "chrome_android": [

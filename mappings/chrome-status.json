@@ -2388,6 +2388,22 @@
   ],
   "border-shape": [
     {
+      "id": 5137293731037184,
+      "name": "CSS border-shape rendering adjustments",
+      "summary": "Aligns border-shape behavior with CSS Borders and Box Decoration Level 4 across backdrop-filter/filter bounds, dashed/dotted/double border-style, background-clip (border-box/padding-box/content-box with border-radius ignored), scrollable overflow, protrusion hit-testing, and getBoundingClientRect().",
+      "motivation": "When border-shape defines a shape (especially protruding outside the layout border-box, or using dashed/dotted/double border-style, background-clip, or backdrop-filter), rendering, hit-testing, overflow, and CSSOM bounding rects previously fell back to the rectangular CSS border-box or ignored stroke/clip rules.",
+      "url": "https://chromestatus.com/feature/5137293731037184",
+      "bug-url": "https://issues.chromium.org/issues/590217342",
+      "spec-link": "https://drafts.csswg.org/css-borders-4/#border-shape",
+      "explainer-links": [
+        "https://github.com/noamr/explainers/blob/main/border-shape-geometry-and-styling-explainer.md"
+      ],
+      "updated": {
+        "by": "nrosenthal@chromium.org",
+        "when": "2026-12-15 12:49:52.069726"
+      }
+    },
+    {
       "id": 5459864205393920,
       "name": "CSS border-shape",
       "summary": "CSS border-shape enables creating non-rectangular borders, with any arbitrary shape (polygon, circle, shape(), etc).\r\n\r\nThough border-shape accepts the same shapes as clip-path, it is fundamentally different: border-shape defines the shape of the border, decorates it, and clips only the inside. \r\n\r\nborder-shape has two variants: one variant that strokes a shape, and another variant that fills between two shapes.",
@@ -4359,7 +4375,7 @@
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-12-14 11:48:40.195677"
+        "when": "2026-12-15 23:30:09.450841"
       }
     },
     {
@@ -4847,7 +4863,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-14 09:40:28.935244"
+        "when": "2026-12-16 01:01:35.329095"
       }
     },
     {
@@ -5926,7 +5942,7 @@
       ],
       "updated": {
         "by": "jochen.kuehner@googlemail.com",
-        "when": "2026-12-10 16:58:55.526962"
+        "when": "2026-12-15 13:44:34.083149"
       }
     }
   ],
@@ -8066,10 +8082,12 @@
       "url": "https://chromestatus.com/feature/5173684820115456",
       "bug-url": "https://issues.chromium.org/issues/40847362",
       "spec-link": "https://drafts.csswg.org/css-sizing-4/#funcdef-width-fit-content",
-      "explainer-links": [],
+      "explainer-links": [
+        "https://drafts.csswg.org/css-sizing-4/#funcdef-width-fit-content"
+      ],
       "updated": {
         "by": "jj@chromium.org",
-        "when": "2026-12-13 16:35:15.289127"
+        "when": "2026-12-15 19:52:26.696877"
       }
     }
   ],
@@ -8489,6 +8507,20 @@
     }
   ],
   "font-loading": [
+    {
+      "id": 5123999844663296,
+      "name": "Remove [LegacyNoInterfaceObject] from FontFaceSet IDL",
+      "summary": "Chromium's FontFaceSet IDL previously used [LegacyNoInterfaceObject], which hid FontFaceSet as a global property and deleted the constructor property from its prototype. This deviated from the CSS Font Loading spec and differed from Safari and Firefox behavior. This change removes [LegacyNoInterfaceObject] from the FontFaceSet IDL, so FontFaceSet is properly exposed as a global property. Since no constructor() is defined in the IDL, calling new FontFaceSet() from JavaScript now throws TypeError: Illegal constructor, matching the spec. This also fixes the historical.html WPT, which was previously failing in Chromium.",
+      "motivation": "Chromium applied [LegacyNoInterfaceObject] to FontFaceSet, hiding it as a global property and breaking \"FontFaceSet\" in self. This caused 18 WPT idlharness failures and one historical.html failure. Safari and Firefox already expose FontFaceSet globally. This brings Chromium into spec compliance with no new constructor exposed.",
+      "url": "https://chromestatus.com/feature/5123999844663296",
+      "bug-url": "https://issues.chromium.org/issues/477568263",
+      "spec-link": "https://drafts.csswg.org/css-font-loading/#fontfaceset",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:23:54.338801"
+      }
+    },
     {
       "id": 5174086494060544,
       "name": "CSS Font Loading API - FontFaceSet: check() method",
@@ -12446,7 +12478,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-11 12:42:25.203997"
+        "when": "2026-12-15 23:59:01.734600"
       }
     }
   ],
@@ -22831,7 +22863,7 @@
       "explainer-links": [],
       "updated": {
         "by": "felipeerias@igalia.com",
-        "when": "2026-12-15 00:39:19.168135"
+        "when": "2026-12-15 21:52:44.773985"
       }
     },
     {
@@ -24276,6 +24308,22 @@
     }
   ],
   "ua-client-hints": [
+    {
+      "id": 5146061235683328,
+      "name": "Send Sec-CH-UA-Model client hint for hybrid desktop/mobile devices",
+      "summary": "The device model is now sent in the Sec-CH-UA-Model client hint for users on Desktop Android devices. No changes for clients on existing Desktop or Mobile devices.",
+      "motivation": "Partners have requested a way to address the analytics use case identified by the UA Client Hints specification.",
+      "url": "https://chromestatus.com/feature/5146061235683328",
+      "bug-url": "https://crbug.com/572021036",
+      "spec-link": "https://wicg.github.io/ua-client-hints/#http-ua-hints",
+      "explainer-links": [
+        "https://github.com/WICG/ua-client-hints/issues/341"
+      ],
+      "updated": {
+        "by": "miketaylr@chromium.org",
+        "when": "2026-12-15 23:02:47.680065"
+      }
+    },
     {
       "id": 6224706757853184,
       "name": "Reduced User-Agent strings by default",
@@ -25817,7 +25865,7 @@
       "explainer-links": [],
       "updated": {
         "by": "blee@igalia.com",
-        "when": "2026-12-10 05:31:29.520685"
+        "when": "2026-12-15 11:46:32.890267"
       }
     },
     {
@@ -31764,7 +31812,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-14 22:18:12.270374"
+        "when": "2026-12-15 17:14:54.430834"
       }
     }
   ],
@@ -31786,6 +31834,106 @@
       "updated": {
         "by": "hiroshige@chromium.org",
         "when": "2026-12-15 01:37:43.373831"
+      }
+    }
+  ],
+  "css-object-model-csspseudoelement": [
+    {
+      "id": 6516055192240128,
+      "name": "CSSPseudoElement support for ::backdrop, ::scroll-marker and ::view-transitions",
+      "summary": "Support for CSSPseudoElement - which is currently only defined for ::after, ::before, and ::marker - is now being extended to include several new pseudo-elements:\n\n::backdrop: useful for closing a dialog when the backdrop is clicked, without interfering with clicks inside the dialog's content. This eliminates the need for complex intersection logic to determine where the click occurred.\n\n::scroll-marker: can be used to collect click statistics.\n\nview transitions: enables geometry-aware view transitions.It also allows you to intercept a view transition mid-flight to start a new one, utilizing the coordinates of the currently animating element to avoid sudden visual jumps.",
+      "motivation": "Support for CSSPseudoElement - which is currently only defined for ::after, ::before, and ::marker - is now being extended to include several new pseudo-elements:\n\n::backdrop: useful for closing a dialog when the backdrop is clicked, without interfering with clicks inside the dialog's content. This eliminates the need for complex intersection logic to determine where the click occurred.\n\n::scroll-marker: can be used to collect click statistics.\n\nview transitions: enables geometry-aware view transitions.It also allows you to intercept a view transition mid-flight to start a new one, utilizing the coordinates of the currently animating element to avoid sudden visual jumps.",
+      "url": "https://chromestatus.com/feature/6516055192240128",
+      "bug-url": null,
+      "spec-link": "https://drafts.csswg.org/css-pseudo-4/#CSSPseudoElement-interface",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:26:06.318870"
+      }
+    }
+  ],
+  "getboxquads": [
+    {
+      "id": 5174563445538816,
+      "name": "CSSOM View GeometryUtils for CSSPseudoElement",
+      "summary": "Developers can use getBoxQuads() to measure transformed pseudo-elements such as ::before and ::after. The three GeometryUtils conversion methods map points, rectangles and quads between coordinate systems. Authors can also pass a CSSPseudoElement as relativeTo or from.",
+      "motivation": "A visual editor needs to draw selection handles around a rotated ::before badge or an independently positioned ::after arrow. The host element’s bounding rectangle cannot tell the editor where those corners are. Reading the pseudo-element’s quads in the overlay’s coordinate system avoids inserting a proxy element that could change layout.",
+      "url": "https://chromestatus.com/feature/5174563445538816",
+      "bug-url": null,
+      "spec-link": "https://drafts.csswg.org/cssom-view/#the-geometryutils-interface",
+      "explainer-links": [
+        "https://jogibear9988.github.io/getBoxQuadsPolyfill/landed.html#next"
+      ],
+      "updated": {
+        "by": "jochen.kuehner@googlemail.com",
+        "when": "2026-12-15 08:53:19.484301"
+      }
+    }
+  ],
+  "iterator-zip-zipkeyed": [
+    {
+      "id": 6249068542164992,
+      "name": "Joint Iteration",
+      "summary": "A TC39 proposal to synchronise the advancement of multiple iterators, often called zip.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/6249068542164992",
+      "bug-url": "https://issues.chromium.org/issues/465357675",
+      "spec-link": "https://github.com/tc39/proposal-joint-iteration",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:32:41.632094"
+      }
+    }
+  ],
+  "protected-audience": [
+    {
+      "id": 6552486106234880,
+      "name": "Deprecate and Remove Protected Audience",
+      "summary": "The Protected Audience API provides a method of interest-group advertising without third-party cookies or user tracking across sites.\n\nFollowing Chrome's announcement that the current approach to third-party cookies will be maintained, we are now planning to deprecate and remove the Protected Audience API (along with certain other Privacy Sandbox APIs, as outlined on the Privacy Sandbox feature status page).",
+      "motivation": "Chrome has announced that the current approach to third-party cookies will be maintained. Since that announcement there has been virtually no interest in the Protected Audience API. Use of the joinAdInterestGroup() API has decreased by almost 100x and use of the runAdAuction() API has decreased by more than 10x. Of the auctions occurring today, virtually none of them have winners (determined by looking at the “Success” bucket count of the Ads.InterestGroup.Auction.Result UMA), implying that they are not providing useful benefit to the pages initiating them.",
+      "url": "https://chromestatus.com/feature/6552486106234880",
+      "bug-url": null,
+      "spec-link": "https://wicg.github.io/turtledove",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:33:35.056601"
+      }
+    }
+  ],
+  "reporting-crashes-storage": [
+    {
+      "id": 6228675846209536,
+      "name": "Crash Reporting key-value API",
+      "summary": "A new key-value API, tentatively `window.crashReport`, backed by a per-Document map holding data that gets appended to crash reports.\n\nSee https://github.com/WICG/crash-reporting/issues/15 for initial discussion. The data placed in this API's backing map gets sent in the `CrashReportBody` [1] if any renderer process crashes are incurred by the site. This lets developers debug what specific state in their application might be causing a given crash.\n\n[1]: https://wicg.github.io/crash-reporting/#crashreportbody",
+      "motivation": "The Crash Reporting API (https://wicg.github.io/crash-reporting/) allows developers to know when their site is crashing in the wild, and get some very rudimentary information associated with each crash. But developers don't have enough to go off to debug the crash further.\n\nThe feature https://chromestatus.com/feature/4731248572628992 allows developers to get a JavaScript stack trace, but only for unresponsive crashes. Outside of this narrow case, developers have a hard time tying their specific logic or features to a real-world crash.\n\nThe `window.crashReport` API exposes a light-weight key-value store that developers can use to store breadcrumbs of their app state, which get appended to crash reports that get sent to their developer-specified endpoints. This significantly helps developers pinpoint the cause of a crash they're seeing in the wild, and radically speed up their debugging cycle.",
+      "url": "https://chromestatus.com/feature/6228675846209536",
+      "bug-url": "https://issues.chromium.org/issues/400432195",
+      "spec-link": "https://github.com/WICG/crash-reporting/pull/37",
+      "explainer-links": [
+        "https://github.com/WICG/crash-reporting/blob/gh-pages/crashReport-explainer.md"
+      ],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:38:06.686152"
+      }
+    }
+  ],
+  "web-animations-iterationcomposite": [
+    {
+      "id": 5198590821662720,
+      "name": "Web Animations Level 2: iterationComposite",
+      "summary": "The iterationComposite property controls how successive iterations of a CSS animation combine with each other, allowing developers to specify whether each successive iteration is calculated independently (\"replace\") or is accumulated with the final value of the previous iteration (\"accumulate\").",
+      "motivation": "The `iterationComposite` property specifies whether each animation iteration starts fresh (\"replace\") or builds upon the previous one (\"accumulate\"), enabling a wider range of progressive animations using declarative syntax instead of manual value tracking.\n\nThis property complements others in the Web Animations API which are already implemented in Chromium, particularly `composite` which controls how simultaneous animations combine.",
+      "url": "https://chromestatus.com/feature/5198590821662720",
+      "bug-url": "https://issues.chromium.org/issues/41133485",
+      "spec-link": "https://drafts.csswg.org/web-animations-2",
+      "explainer-links": [],
+      "updated": {
+        "by": "daniel@ddbeck.com",
+        "when": "2026-12-15 12:34:30.092514"
       }
     }
   ]
