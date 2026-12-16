@@ -4375,7 +4375,7 @@
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-12-15 23:30:09.450841"
+        "when": "2026-12-16 08:39:59.788895"
       }
     },
     {
@@ -4835,7 +4835,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-14 09:40:13.803991"
+        "when": "2026-12-16 16:20:45.997836"
       }
     },
     {
@@ -4863,7 +4863,7 @@
       "explainer-links": [],
       "updated": {
         "by": "jarhar@chromium.org",
-        "when": "2026-12-16 01:01:35.329095"
+        "when": "2026-12-16 16:55:09.228439"
       }
     },
     {
@@ -12478,7 +12478,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-15 23:59:01.734600"
+        "when": "2026-12-16 17:09:38.332470"
       }
     }
   ],
@@ -14482,6 +14482,23 @@
     }
   ],
   "mouse-events": [
+    {
+      "id": 5155277698629632,
+      "name": "Update text selection before dispatching click inside selected text",
+      "summary": "Chrome updates the selection before dispatching click when a user clicks inside selected text without dragging. A click handler can read the new caret position or insert text there with setRangeText(). Canceling mouseup still preserves the selection.",
+      "motivation": "A masked input may need to move the caret to the next editable character when a user clicks inside a selection. In Chrome its click handler still sees the old range. The Inputmask reporter confirmed that delaying the handler with a timer worked around the problem (https://github.com/RobinHerbots/Inputmask/issues/1218).\n\nThe difference also affects edits. Select 12345678, click between 4 and 5 and call setRangeText(\"X\") in the click handler. Chrome replaces all eight digits with X. Firefox inserts X at the caret, producing 1234X5678. The prototype lets the handler use that caret immediately while preserving the opportunity to cancel mouseup.\n\nThe UI Events Algorithms draft describes mouseup and click dispatch but leaves the timing of this selection update unspecified. The prototype will help evaluate compatibility and inform a separate Intent to Ship. Feedback on sites that rely on the old range during click would be especially useful.",
+      "url": "https://chromestatus.com/feature/5155277698629632",
+      "bug-url": "https://issues.chromium.org/issues/40686462",
+      "spec-link": "https://w3c.github.io/uievents/event-algo.html#handle-native-mouse-up",
+      "explainer-links": [
+        "https://issues.chromium.org/issues/40686462",
+        "https://groups.google.com/a/chromium.org/g/blink-dev/c/YUXe7QEQAc8"
+      ],
+      "updated": {
+        "by": "roshan@chromium.org",
+        "when": "2026-12-16 14:11:09.623520"
+      }
+    },
     {
       "id": 5298387739082752,
       "name": "Update text selection on mouseup before dispatching click event",
@@ -22863,7 +22880,7 @@
       "explainer-links": [],
       "updated": {
         "by": "felipeerias@igalia.com",
-        "when": "2026-12-15 21:52:44.773985"
+        "when": "2026-12-16 14:05:47.028295"
       }
     },
     {
@@ -24321,7 +24338,7 @@
       ],
       "updated": {
         "by": "miketaylr@chromium.org",
-        "when": "2026-12-15 23:02:47.680065"
+        "when": "2026-12-16 09:50:28.562905"
       }
     },
     {
@@ -28573,6 +28590,48 @@
   ],
   "webrtc": [
     {
+      "id": 5088619806195712,
+      "name": "Deprecate and remove webkitRTCPeerConnection",
+      "summary": "Deprecate and remove the legacy, vendor-prefixed webkitRTCPeerConnection window alias. The standard unprefixed RTCPeerConnection interface has been supported across all major browsers for years, and neither Firefox nor Safari exposes webkitRTCPeerConnection. Removing it improves interoperability across browsers (part of Interop 2026). Applications should use RTCPeerConnection instead.\n",
+      "motivation": "Legacy, obsolete, vendor-prefixed LegacyWindowAlias for RTCPeerConnection that does not exist in the W3C WebRTC specification; Blink is the only major engine exposing it. Removing it is part of Interop 2026.",
+      "url": "https://chromestatus.com/feature/5088619806195712",
+      "bug-url": "https://crbug.com/597659562",
+      "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcpeerconnection",
+      "explainer-links": [],
+      "updated": {
+        "by": "guidou@google.com",
+        "when": "2026-12-16 14:02:51.620657"
+      }
+    },
+    {
+      "id": 6096876330942464,
+      "name": "Deprecate and remove RTCPeerConnection.removeStream() and onremovestream",
+      "summary": "Deprecate and remove the legacy, non-standard RTCPeerConnection.removeStream() method and onremovestream event handler (along with the removestream event). These stream-based APIs were removed from the W3C WebRTC specification in favor of track-based APIs and are not implemented in Firefox or Safari. Removing them improves interoperability across browsers. Applications should use RTCPeerConnection.removeTrack() instead of removeStream(), and MediaStream's removetrack event (with RTCPeerConnection.ontrack) instead of onremovestream.",
+      "motivation": "Legacy, obsolete, non-standard APIs removed from the W3C WebRTC specification in favor of track-based APIs; Blink is the only major engine implementing them.\n\nThe plan is to deprecate in M162 and remove in M165",
+      "url": "https://chromestatus.com/feature/6096876330942464",
+      "bug-url": "https://crbug.com/597651180",
+      "spec-link": "https://w3c.github.io/webrtc-pc/#dom-rtcpeerconnection",
+      "explainer-links": [],
+      "updated": {
+        "by": "guidou@google.com",
+        "when": "2026-12-16 14:02:21.147210"
+      }
+    },
+    {
+      "id": 5088814086356992,
+      "name": "Deprecate and Remove RTCDataChannel.reliable",
+      "summary": "Deprecate and remove the legacy, non-standard RTCDataChannel.reliable attribute. This attribute is not part of the W3C WebRTC specification and is not implemented in Firefox or Safari. Removing it improves interoperability across browsers. Applications can check maxPacketLifeTime === null && maxRetransmits === null to determine whether a data channel is fully reliable.\n\nThe plan is to deprecate in 162 and remove in 165",
+      "motivation": "Legacy, obsolete, non-standard attribute not present in the W3C WebRTC specification; Blink is the only major engine implementing it.\nIts page load counter reports ~0.0004%.\nThe field can be easily polyfilled using two other standard fields ( maxPacketLifeTime and maxRetransmits).\n",
+      "url": "https://chromestatus.com/feature/5088814086356992",
+      "bug-url": "https://crbug.com/597640184",
+      "spec-link": "https://w3c.github.io/webrtc-pc/#webidl-rtcdatachannel",
+      "explainer-links": [],
+      "updated": {
+        "by": "guidou@google.com",
+        "when": "2026-12-16 14:02:35.591299"
+      }
+    },
+    {
       "id": 5108483996385280,
       "name": "Required RTCSessionDescriptionInit.type",
       "summary": "The RTCSessionDescriptionInit.type must be required according to the WebRTC spec, but it is optional in Blink.\n\nAs part of Interop 2026, we want to make it required to align with the spec and all other major browser engines.\n\nSince required-ness cannot be controlled via WebIDL we have implemented it in C++ and guard it with a Runtime Enabled Feature that should act as a kill switch once we ship the change. \n\nArguably, this can also be seen as a bug fix guarded by a kill switch.",
@@ -28596,8 +28655,8 @@
       "spec-link": "https://w3c.github.io/webrtc-pc/#rtcerror-interface",
       "explainer-links": [],
       "updated": {
-        "by": "caseydwyer@google.com",
-        "when": "2026-12-11 21:24:52.074928"
+        "by": "guidou@google.com",
+        "when": "2026-12-16 09:02:47.491734"
       }
     },
     {
@@ -31268,7 +31327,7 @@
       ],
       "updated": {
         "by": "fbeaufort@google.com",
-        "when": "2026-12-15 00:11:31.871962"
+        "when": "2026-12-16 16:23:47.494841"
       }
     }
   ],
@@ -31812,7 +31871,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-15 17:14:54.430834"
+        "when": "2026-12-16 14:05:27.891295"
       }
     }
   ],
@@ -31934,6 +31993,22 @@
       "updated": {
         "by": "daniel@ddbeck.com",
         "when": "2026-12-15 12:34:30.092514"
+      }
+    }
+  ],
+  "selectors": [
+    {
+      "id": 4833693634527232,
+      "name": "Preserve invalid selectors when serializing :is() and :where()",
+      "summary": "Chromium will now keep invalid selectors inside :is() and :where() when\nserializing, instead of dropping them. This follows the\nCSSWG resolution in w3c/csswg-drafts#8356, and matches Firefox and Safari.",
+      "motivation": null,
+      "url": "https://chromestatus.com/feature/4833693634527232",
+      "bug-url": null,
+      "spec-link": null,
+      "explainer-links": [],
+      "updated": {
+        "by": "blee@igalia.com",
+        "when": "2026-12-16 05:27:51.716336"
       }
     }
   ]

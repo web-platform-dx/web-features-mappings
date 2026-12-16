@@ -2431,11 +2431,6 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
     ]
   },
-  "grid-lanes": {
-    "firefox": [
-      "https://bugzil.la/1981604"
-    ]
-  },
   "hanging-punctuation": {
     "chrome": [
       "https://crbug.com/41491716"
@@ -3441,6 +3436,9 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
+    ],
+    "firefox": [
+      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -6696,6 +6694,9 @@
   },
   "webrtc": {
     "chrome": [
+      "https://crbug.com/597659562",
+      "https://crbug.com/597651180",
+      "https://crbug.com/597640184",
       "https://crrev.com/c/8816042",
       "https://crbug.com/595147448",
       "https://g-issues.chromium.org/issues/350927786",
