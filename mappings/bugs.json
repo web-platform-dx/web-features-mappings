@@ -303,7 +303,14 @@
   "attr": {
     "chrome": [
       "https://crbug.com/400981738",
-      "https://bugs.chromium.org/p/chromium/issues/detail?id=246571"
+      "https://bugs.chromium.org/p/chromium/issues/detail?id=246571",
+      "https://crbug.com/387281256"
+    ],
+    "chrome_android": [
+      "https://crbug.com/387281256"
+    ],
+    "edge": [
+      "https://crbug.com/387281256"
     ],
     "firefox": [
       "https://bugzil.la/435426"
@@ -777,6 +784,12 @@
     "firefox_android": [
       "https://bugzil.la/1838506",
       "https://bugzil.la/1635189"
+    ],
+    "safari": [
+      "https://webkit.org/b/325085"
+    ],
+    "safari_ios": [
+      "https://webkit.org/b/325085"
     ]
   },
   "clip-path": {
@@ -1908,12 +1921,6 @@
     ],
     "firefox_android": [
       "https://bugzil.la/1936180"
-    ],
-    "safari": [
-      "https://webkit.org/b/284347"
-    ],
-    "safari_ios": [
-      "https://webkit.org/b/284347"
     ]
   },
   "field-sizing": {
@@ -2535,7 +2542,8 @@
   },
   "html-setters": {
     "firefox": [
-      "https://bugzil.la/2075152"
+      "https://bugzil.la/2075152",
+      "https://bugzil.la/2074433"
     ],
     "safari": [
       "https://webkit.org/b/303808"
@@ -2993,12 +3001,6 @@
   "iterator-zip-zipkeyed": {
     "chrome": [
       "https://issues.chromium.org/issues/465357675"
-    ],
-    "safari": [
-      "https://webkit.org/b/303246"
-    ],
-    "safari_ios": [
-      "https://webkit.org/b/303246"
     ]
   },
   "iterators": {
@@ -3059,6 +3061,14 @@
     ],
     "firefox": [
       "https://bugzil.la/1658310"
+    ]
+  },
+  "justify-self-block": {
+    "firefox": [
+      "https://bugzil.la/1930584"
+    ],
+    "firefox_android": [
+      "https://bugzil.la/1930584"
     ]
   },
   "keyboard-events": {
@@ -3426,10 +3436,12 @@
     ],
     "safari": [
       "https://webkit.org/b/137293",
+      "https://webkit.org/b/302080",
       "https://webkit.org/b/282530"
     ],
     "safari_ios": [
       "https://webkit.org/b/137293",
+      "https://webkit.org/b/302080",
       "https://webkit.org/b/282530"
     ]
   },
@@ -3868,6 +3880,9 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=1303102"
     ],
     "firefox": [
+      "https://bugzil.la/1773791"
+    ],
+    "firefox_android": [
       "https://bugzil.la/1773791"
     ]
   },
@@ -4515,6 +4530,15 @@
     ]
   },
   "random-item": {
+    "chrome": [
+      "https://crbug.com/537461414"
+    ],
+    "chrome_android": [
+      "https://crbug.com/537461414"
+    ],
+    "edge": [
+      "https://crbug.com/537461414"
+    ],
     "firefox": [
       "https://bugzil.la/2096356"
     ]
@@ -5717,6 +5741,11 @@
       "https://crbug.com/665898"
     ]
   },
+  "text-decoration-inset": {
+    "firefox": [
+      "https://bugzil.la/1780887"
+    ]
+  },
   "text-decoration-selection": {
     "firefox": [
       "https://bugzil.la/1612598"
@@ -6098,12 +6127,6 @@
     ],
     "firefox": [
       "https://bugzil.la/1823896"
-    ],
-    "safari": [
-      "https://webkit.org/b/306447"
-    ],
-    "safari_ios": [
-      "https://webkit.org/b/306447"
     ]
   },
   "view-transitions-element-scoped": {

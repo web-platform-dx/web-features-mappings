@@ -1791,6 +1791,9 @@
   "element-timing": [
     {
       "shortname": "element-timing"
+    },
+    {
+      "shortname": "paint-timing"
     }
   ],
   "em": [
@@ -3373,6 +3376,9 @@
   "largest-contentful-paint": [
     {
       "shortname": "largest-contentful-paint"
+    },
+    {
+      "shortname": "paint-timing"
     }
   ],
   "layout-direction-override": [
@@ -3665,6 +3671,14 @@
     {
       "shortname": "cssom-1"
     },
+    {
+      "shortname": "html"
+    },
+    {
+      "shortname": "mathml-core"
+    }
+  ],
+  "mathml-a": [
     {
       "shortname": "html"
     },
@@ -4139,6 +4153,11 @@
     },
     {
       "shortname": "fill-stroke-3"
+    }
+  ],
+  "opaquerange": [
+    {
+      "shortname": "dom"
     }
   ],
   "open-pseudo": [
@@ -6306,6 +6325,11 @@
   "unicode-point-escapes": [
     {
       "shortname": "ecmascript"
+    }
+  ],
+  "unload": [
+    {
+      "shortname": "html"
     }
   ],
   "unset-value": [

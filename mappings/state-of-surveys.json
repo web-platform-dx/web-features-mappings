@@ -1,534 +1,21 @@
 {
-  "error-cause": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.0.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
-      "question": "features",
-      "subQuestion": "syntax_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.5.entity"
-    }
-  ],
-  "logical-assignments": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.1.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
-      "question": "features",
-      "subQuestion": "syntax_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.3.entity"
-    }
-  ],
-  "set-methods": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.2.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#object_features",
-      "question": "features",
-      "subQuestion": "object_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.object_features.combined.allEditions.0.buckets.1.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#set_features",
-      "question": "features",
-      "subQuestion": "set_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.set_features.combined.allEditions.0.buckets.1.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.2.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#object_features",
-      "question": "features",
-      "subQuestion": "object_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.object_features.responses.currentEdition.buckets.0.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#set_features",
-      "question": "features",
-      "subQuestion": "set_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.set_features.responses.currentEdition.buckets.0.entity"
-    }
-  ],
-  "array-fromasync": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.3.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#array_features",
-      "question": "features",
-      "subQuestion": "array_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.array_features.combined.allEditions.0.buckets.6.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.3.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#array_features",
-      "question": "features",
-      "subQuestion": "array_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.array_features.responses.currentEdition.buckets.5.entity"
-    }
-  ],
-  "temporal": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.4.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.10.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.0.buckets.17.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#js_new_features",
-      "question": "features",
-      "subQuestion": "js_new_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.js_new_features.combined.allEditions.0.buckets.0.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features",
-      "question": "usage",
-      "subQuestion": "html_interoperability_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features.freeform.allEditions.1.buckets.3.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
-      "question": "usage",
-      "subQuestion": "html_interoperability_features_features_only",
-      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.18.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
-      "question": "usage",
-      "subQuestion": "html_interoperability_features_features_only",
-      "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features_features_only.freeform.allEditions.1.buckets.19.entity"
-    }
-  ],
-  "hashbang-comments": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.5.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
-      "question": "features",
-      "subQuestion": "syntax_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.4.entity"
-    }
-  ],
-  "promise-try": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.6.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.3.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.6.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.2.entity"
-    }
-  ],
-  "array-by-copy": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.7.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#array_features",
-      "question": "features",
-      "subQuestion": "array_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.array_features.combined.allEditions.0.buckets.0.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.7.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#array_features",
-      "question": "features",
-      "subQuestion": "array_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.array_features.responses.currentEdition.buckets.0.entity"
-    }
-  ],
-  "webauthn": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.8.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.9.entity"
-    }
-  ],
-  "page-visibility": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
-      "question": "reading_list",
-      "subQuestion": "reading_list",
-      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.13.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.5.entity"
-    }
-  ],
-  "promise-allsettled": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.0.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.0.entity"
-    }
-  ],
-  "promise-any": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.1.entity"
-    },
-    {
-      "name": "State of JS 2024",
-      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
-      "question": "features",
-      "subQuestion": "async_features",
-      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.1.entity"
-    }
-  ],
-  "websockets": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.0.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.24.entity"
-    }
-  ],
-  "geolocation": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.2.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.2.entity"
-    }
-  ],
-  "web-animations": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.3.entity"
-    }
-  ],
-  "webgl": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.4.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.19.nestedBuckets.0.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_multimedia_features",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_multimedia_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_multimedia_features.7.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points.freeform.allEditions.0.buckets.14.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_features",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_features.freeform.allEditions.0.buckets.3.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_interop_issues_1",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points_interop_issues_1",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_interop_issues_1.freeform.allEditions.0.buckets.15.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_limitations_1",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points_limitations_1",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_limitations_1.freeform.allEditions.0.buckets.13.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
-      "question": "features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.24.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
-      "question": "_all_features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.24.entity"
-    }
-  ],
-  "wasm": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.6.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.23.entity"
-    }
-  ],
-  "webrtc": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.7.entity"
-    },
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
-      "question": "features",
-      "subQuestion": "browser_apis_pain_points",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.3.entity"
-    }
-  ],
-  "broadcast-channel": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.11.entity"
-    }
-  ],
-  "gamepad": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.13.entity"
-    }
-  ],
-  "webxr-device": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.14.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_multimedia_features",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_multimedia_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_multimedia_features.5.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_features",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_features.freeform.allEditions.0.buckets.6.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_interop_issues_1",
-      "question": "graphics_multimedia",
-      "subQuestion": "graphics_pain_points_interop_issues_1",
-      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_interop_issues_1.freeform.allEditions.0.buckets.19.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
-      "question": "features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.22.entity"
-    },
-    {
-      "name": "State of HTML 2025",
-      "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
-      "question": "_all_features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.22.entity"
-    }
-  ],
-  "urlpattern": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.8.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/content/#content_features",
-      "question": "content",
-      "subQuestion": "content_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.content.content_features.7.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
-      "question": "_all_features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.20.entity"
-    }
-  ],
-  "scheduler": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
-      "question": "features",
-      "subQuestion": "browser_api_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.15.entity"
+  "service-workers": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/other_tools/#runtimes",
+      "question": "other_tools",
+      "subQuestion": "runtimes",
+      "path": "dataAPI.surveys.state_of_js.js2026.other_tools.runtimes.combined.allEditions.0.buckets.3.entity"
     }
   ],
   "file-system-access": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.0.nestedBuckets.0.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -707,6 +194,13 @@
   ],
   "web-bluetooth": [
     {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.1.entity"
+    },
+    {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
       "question": "features",
@@ -784,7 +278,60 @@
       "path": "dataAPI.surveys.state_of_html.html2024.usage.html_interoperability_features.freeform.allEditions.1.buckets.15.entity"
     }
   ],
+  "geolocation": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.2.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.2.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.2.entity"
+    }
+  ],
+  "webrtc": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.3.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.7.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.1.nestedBuckets.0.nestedBuckets.3.entity"
+    }
+  ],
   "webusb": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.4.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -884,7 +431,32 @@
       "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.63.entity"
     }
   ],
+  "server-sent-events": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.6.entity"
+    }
+  ],
+  "web-audio": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.7.entity"
+    }
+  ],
   "share": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.8.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -1005,7 +577,152 @@
       "path": "dataAPI.surveys.state_of_html.html2024.features.all_features.44.entity"
     }
   ],
+  "streams": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.0.nestedBuckets.9.entity"
+    }
+  ],
+  "indexeddb": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.1.nestedBuckets.1.nestedBuckets.0.entity"
+    }
+  ],
+  "cors": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.5.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points",
+      "question": "content",
+      "subQuestion": "content_pain_points",
+      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points.freeform.allEditions.0.buckets.4.nestedBuckets.2.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points_features",
+      "question": "content",
+      "subQuestion": "content_pain_points_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points_features.freeform.allEditions.0.buckets.6.entity"
+    }
+  ],
+  "web-cryptography": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.5.nestedBuckets.3.entity"
+    }
+  ],
+  "webauthn": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.5.nestedBuckets.4.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.8.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.9.entity"
+    }
+  ],
+  "temporal": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.9.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.4.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.10.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.0.buckets.17.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.js_new_features.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features",
+      "question": "usage",
+      "subQuestion": "html_interoperability_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features.freeform.allEditions.1.buckets.3.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
+      "question": "usage",
+      "subQuestion": "html_interoperability_features_features_only",
+      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.18.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
+      "question": "usage",
+      "subQuestion": "html_interoperability_features_features_only",
+      "path": "dataAPI.surveys.state_of_html.html2025.usage.html_interoperability_features_features_only.freeform.allEditions.1.buckets.19.entity"
+    }
+  ],
   "shadow-dom": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.10.nestedBuckets.0.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -1287,7 +1004,65 @@
       "path": "dataAPI.surveys.state_of_css.css2026.usage.css_general_pain_points_features.freeform.allEditions.1.buckets.5.nestedBuckets.0.entity"
     }
   ],
+  "autonomous-custom-elements": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.10.nestedBuckets.1.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_features",
+      "question": "web_components",
+      "subQuestion": "web_components_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_features.0.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_pain_points",
+      "question": "web_components",
+      "subQuestion": "web_components_pain_points",
+      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_pain_points.freeform.allEditions.0.buckets.6.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_pain_points_features",
+      "question": "web_components",
+      "subQuestion": "web_components_pain_points_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_pain_points_features.freeform.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points",
+      "question": "content",
+      "subQuestion": "content_pain_points",
+      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points.freeform.allEditions.0.buckets.6.nestedBuckets.1.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points_features",
+      "question": "content",
+      "subQuestion": "content_pain_points_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.1.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
+      "question": "_all_features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.29.entity"
+    }
+  ],
   "navigation": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.13.nestedBuckets.0.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -1310,7 +1085,86 @@
       "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.12.entity"
     }
   ],
+  "webgl": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.19.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.4.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.19.nestedBuckets.0.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_multimedia_features",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_multimedia_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_multimedia_features.7.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points.freeform.allEditions.0.buckets.14.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_features",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_features.freeform.allEditions.0.buckets.3.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_interop_issues_1",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points_interop_issues_1",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_interop_issues_1.freeform.allEditions.0.buckets.15.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_limitations_1",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points_limitations_1",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_limitations_1.freeform.allEditions.0.buckets.13.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
+      "question": "features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.24.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
+      "question": "_all_features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.24.entity"
+    }
+  ],
   "canvas": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.19.nestedBuckets.1.entity"
+    },
     {
       "name": "State of JS 2025",
       "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
@@ -1366,6 +1220,480 @@
       "question": "_all_features",
       "subQuestion": "all_features",
       "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.18.entity"
+    }
+  ],
+  "webgpu": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.19.nestedBuckets.2.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
+      "question": "usage",
+      "subQuestion": "html_interoperability_features_features_only",
+      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.15.entity"
+    }
+  ],
+  "fetch": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.21.entity"
+    }
+  ],
+  "wasm": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.23.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.6.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.23.entity"
+    }
+  ],
+  "websockets": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.browser_apis_pain_points.freeform.allEditions.0.buckets.24.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_apis_pain_points",
+      "question": "features",
+      "subQuestion": "browser_apis_pain_points",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_apis_pain_points.freeform.allEditions.1.buckets.24.entity"
+    }
+  ],
+  "getorinsert": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.3.entity"
+    }
+  ],
+  "json-raw": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.4.entity"
+    }
+  ],
+  "explicit-resource-management": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.5.entity"
+    }
+  ],
+  "import-defer": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.6.entity"
+    }
+  ],
+  "iterator-concat": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.9.entity"
+    }
+  ],
+  "iterator-zip-zipkeyed": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.0.buckets.10.entity"
+    }
+  ],
+  "iterator-methods": [
+    {
+      "name": "State of JS 2026",
+      "url": "https://2026.stateofjs.com/en-US/features/#js_new_features",
+      "question": "features",
+      "subQuestion": "js_new_features",
+      "path": "dataAPI.surveys.state_of_js.js2026.features.js_new_features.combined.allEditions.1.buckets.4.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
+      "question": "features",
+      "subQuestion": "syntax_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.1.buckets.4.entity"
+    }
+  ],
+  "error-cause": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
+      "question": "features",
+      "subQuestion": "syntax_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.5.entity"
+    }
+  ],
+  "logical-assignments": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
+      "question": "features",
+      "subQuestion": "syntax_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.3.entity"
+    }
+  ],
+  "set-methods": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.2.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#object_features",
+      "question": "features",
+      "subQuestion": "object_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.object_features.combined.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#set_features",
+      "question": "features",
+      "subQuestion": "set_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.set_features.combined.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.2.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#object_features",
+      "question": "features",
+      "subQuestion": "object_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.object_features.responses.currentEdition.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#set_features",
+      "question": "features",
+      "subQuestion": "set_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.set_features.responses.currentEdition.buckets.0.entity"
+    }
+  ],
+  "array-fromasync": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.3.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#array_features",
+      "question": "features",
+      "subQuestion": "array_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.array_features.combined.allEditions.0.buckets.6.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.3.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#array_features",
+      "question": "features",
+      "subQuestion": "array_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.array_features.responses.currentEdition.buckets.5.entity"
+    }
+  ],
+  "hashbang-comments": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.5.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
+      "question": "features",
+      "subQuestion": "syntax_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.4.entity"
+    }
+  ],
+  "promise-try": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.6.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.3.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.6.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.2.entity"
+    }
+  ],
+  "array-by-copy": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.7.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#array_features",
+      "question": "features",
+      "subQuestion": "array_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.array_features.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2024.reading_list.reading_list.responses.currentEdition.buckets.7.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#array_features",
+      "question": "features",
+      "subQuestion": "array_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.array_features.responses.currentEdition.buckets.0.entity"
+    }
+  ],
+  "page-visibility": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#reading_list",
+      "question": "reading_list",
+      "subQuestion": "reading_list",
+      "path": "dataAPI.surveys.state_of_js.js2025.reading_list.reading_list.combined.allEditions.0.buckets.13.entity"
+    },
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.5.entity"
+    }
+  ],
+  "promise-allsettled": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.0.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.0.entity"
+    }
+  ],
+  "promise-any": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.async_features.combined.allEditions.0.buckets.1.entity"
+    },
+    {
+      "name": "State of JS 2024",
+      "url": "https://2024.stateofjs.com/en-US/features/#async_features",
+      "question": "features",
+      "subQuestion": "async_features",
+      "path": "dataAPI.surveys.state_of_js.js2024.features.async_features.responses.currentEdition.buckets.1.entity"
+    }
+  ],
+  "web-animations": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.3.entity"
+    }
+  ],
+  "broadcast-channel": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.11.entity"
+    }
+  ],
+  "gamepad": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.13.entity"
+    }
+  ],
+  "webxr-device": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.0.buckets.14.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_multimedia_features",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_multimedia_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_multimedia_features.5.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_features",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_features.freeform.allEditions.0.buckets.6.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/graphics_multimedia/#graphics_pain_points_interop_issues_1",
+      "question": "graphics_multimedia",
+      "subQuestion": "graphics_pain_points_interop_issues_1",
+      "path": "dataAPI.surveys.state_of_html.html2025.graphics_multimedia.graphics_pain_points_interop_issues_1.freeform.allEditions.0.buckets.19.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/features/#all_features",
+      "question": "features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2025.features.all_features.22.entity"
+    },
+    {
+      "name": "State of HTML 2025",
+      "url": "https://2025.stateofhtml.com/en-US/_all_features/#all_features",
+      "question": "_all_features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.22.entity"
+    }
+  ],
+  "urlpattern": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.8.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/content/#content_features",
+      "question": "content",
+      "subQuestion": "content_features",
+      "path": "dataAPI.surveys.state_of_html.html2026.content.content_features.7.entity"
+    },
+    {
+      "name": "State of HTML 2026",
+      "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
+      "question": "_all_features",
+      "subQuestion": "all_features",
+      "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.20.entity"
+    }
+  ],
+  "scheduler": [
+    {
+      "name": "State of JS 2025",
+      "url": "https://2025.stateofjs.com/en-US/features/#browser_api_features",
+      "question": "features",
+      "subQuestion": "browser_api_features",
+      "path": "dataAPI.surveys.state_of_js.js2025.features.browser_api_features.combined.allEditions.1.buckets.15.entity"
     }
   ],
   "regexp-escape": [
@@ -1439,59 +1767,6 @@
       "question": "features",
       "subQuestion": "syntax_features",
       "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.0.buckets.0.entity"
-    }
-  ],
-  "iterator-methods": [
-    {
-      "name": "State of JS 2025",
-      "url": "https://2025.stateofjs.com/en-US/features/#syntax_features",
-      "question": "features",
-      "subQuestion": "syntax_features",
-      "path": "dataAPI.surveys.state_of_js.js2025.features.syntax_features.combined.allEditions.1.buckets.4.entity"
-    }
-  ],
-  "autonomous-custom-elements": [
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_features",
-      "question": "web_components",
-      "subQuestion": "web_components_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_features.0.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_pain_points",
-      "question": "web_components",
-      "subQuestion": "web_components_pain_points",
-      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_pain_points.freeform.allEditions.0.buckets.6.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/features/web_components/#web_components_pain_points_features",
-      "question": "web_components",
-      "subQuestion": "web_components_pain_points_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.web_components.web_components_pain_points_features.freeform.allEditions.0.buckets.1.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points",
-      "question": "content",
-      "subQuestion": "content_pain_points",
-      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points.freeform.allEditions.0.buckets.6.nestedBuckets.1.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points_features",
-      "question": "content",
-      "subQuestion": "content_pain_points_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points_features.freeform.allEditions.0.buckets.1.nestedBuckets.1.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/_all_features/#all_features",
-      "question": "_all_features",
-      "subQuestion": "all_features",
-      "path": "dataAPI.surveys.state_of_html.html2026._all_features.all_features.29.entity"
     }
   ],
   "scoped-custom-element-registries": [
@@ -3848,15 +4123,6 @@
       "path": "dataAPI.surveys.state_of_html.html2025._all_features.all_features.64.entity"
     }
   ],
-  "webgpu": [
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/usage/#html_interoperability_features_features_only",
-      "question": "usage",
-      "subQuestion": "html_interoperability_features_features_only",
-      "path": "dataAPI.surveys.state_of_html.html2026.usage.html_interoperability_features_features_only.freeform.allEditions.0.buckets.15.entity"
-    }
-  ],
   "svg": [
     {
       "name": "State of HTML 2026",
@@ -5676,22 +5942,6 @@
       "question": "content",
       "subQuestion": "content_features",
       "path": "dataAPI.surveys.state_of_html.html2023.content.content_features.3.entity"
-    }
-  ],
-  "cors": [
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points",
-      "question": "content",
-      "subQuestion": "content_pain_points",
-      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points.freeform.allEditions.0.buckets.4.nestedBuckets.2.entity"
-    },
-    {
-      "name": "State of HTML 2026",
-      "url": "https://2026.stateofhtml.com/en-US/content/#content_pain_points_features",
-      "question": "content",
-      "subQuestion": "content_pain_points_features",
-      "path": "dataAPI.surveys.state_of_html.html2026.content.content_pain_points_features.freeform.allEditions.0.buckets.6.entity"
     }
   ],
   "intl": [

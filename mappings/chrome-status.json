@@ -2400,7 +2400,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-15 12:49:52.069726"
+        "when": "2026-12-18 13:06:33.685047"
       }
     },
     {
@@ -4375,7 +4375,7 @@
       "explainer-links": [],
       "updated": {
         "by": "vizlatin@microsoft.com",
-        "when": "2026-12-16 08:39:59.788895"
+        "when": "2026-12-16 18:27:45.351993"
       }
     },
     {
@@ -5047,16 +5047,18 @@
   "dedicated-workers": [
     {
       "id": 5174660823121920,
-      "name": "NoSynchronousThrowForCrossOriginBlockedWorker",
+      "name": "Dispatch error event instead of throwing for cross-origin worker script URLs",
       "summary": "To match the spec and the WHATWG issue resolution about the cross-origin violation check for the worker script URL fetching, remove the synchronous SecurityError throw on worker construction and dispatch an error event via the worker's error handler for the cross-origin failure, similar to how DedicatedWorker and SharedWorker already handle Content Security Policy failures.",
       "motivation": "In Chrome, Worker/SharedWorker construction currently throws a synchronous SecurityError when the HTTP(S) script URL can't be read by the creator's origin. (e.g. constructing a Worker within an opaque-origin context such as a sandboxed iframe or a data: URL document).\n\nBut this doesn't match the behavior described in the HTML and Fetch specs. The cross-origin violation on the script URL fetching should be sent as an error event, so the caller can handle the failure asynchronously via the worker's error handler, as per the resolved issue and relevant spec. (https://github.com/whatwg/html/issues/337, https://html.spec.whatwg.org/#dom-worker, https://fetch.spec.whatwg.org/#fetching)\n\nOther browsers (Firefox/WebKit) already follow the spec.",
       "url": "https://chromestatus.com/feature/5174660823121920",
       "bug-url": "https://issues.chromium.org/issues/40676421",
       "spec-link": "https://html.spec.whatwg.org/#dom-worker",
-      "explainer-links": [],
+      "explainer-links": [
+        "https://github.com/whatwg/html/issues/337"
+      ],
       "updated": {
         "by": "blee@igalia.com",
-        "when": "2026-08-20 01:42:53.927717"
+        "when": "2026-12-18 07:46:08.632726"
       }
     },
     {
@@ -8087,7 +8089,7 @@
       ],
       "updated": {
         "by": "jj@chromium.org",
-        "when": "2026-12-15 19:52:26.696877"
+        "when": "2026-12-18 09:35:37.680796"
       }
     }
   ],
@@ -12478,7 +12480,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-16 17:09:38.332470"
+        "when": "2026-12-18 13:21:38.207533"
       }
     }
   ],
@@ -14496,7 +14498,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-16 14:11:09.623520"
+        "when": "2026-12-18 09:45:05.641265"
       }
     },
     {
@@ -19674,7 +19676,7 @@
       "explainer-links": [],
       "updated": {
         "by": "kevers@google.com",
-        "when": "2026-12-11 13:40:17.785626"
+        "when": "2026-12-18 09:36:53.206802"
       }
     },
     {
@@ -21459,7 +21461,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-14 18:02:02.828361"
+        "when": "2026-12-16 17:49:36.366943"
       }
     },
     {
@@ -22880,7 +22882,7 @@
       "explainer-links": [],
       "updated": {
         "by": "felipeerias@igalia.com",
-        "when": "2026-12-16 14:05:47.028295"
+        "when": "2026-12-17 17:22:18.192928"
       }
     },
     {
@@ -24338,7 +24340,7 @@
       ],
       "updated": {
         "by": "miketaylr@chromium.org",
-        "when": "2026-12-16 09:50:28.562905"
+        "when": "2026-12-17 19:53:16.316777"
       }
     },
     {
@@ -28600,13 +28602,13 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-16 14:02:51.620657"
+        "when": "2026-12-18 09:38:15.335404"
       }
     },
     {
       "id": 6096876330942464,
       "name": "Deprecate and remove RTCPeerConnection.removeStream() and onremovestream",
-      "summary": "Deprecate and remove the legacy, non-standard RTCPeerConnection.removeStream() method and onremovestream event handler (along with the removestream event). These stream-based APIs were removed from the W3C WebRTC specification in favor of track-based APIs and are not implemented in Firefox or Safari. Removing them improves interoperability across browsers. Applications should use RTCPeerConnection.removeTrack() instead of removeStream(), and MediaStream's removetrack event (with RTCPeerConnection.ontrack) instead of onremovestream.",
+      "summary": "Deprecate and remove the legacy, non-standard RTCPeerConnection.removeStream() method and onremovestream event handler (along with the removestream event). These stream-based APIs were removed from the W3C WebRTC specification in favor of track-based APIs and are not implemented in Firefox or Safari. Removing them improves interoperability across browsers. Applications should use RTCPeerConnection.removeTrack() instead of removeStream(), and MediaStream's removetrack event (with RTCPeerConnection.ontrack) instead of onremovestream.\n\nThe plan is to deprecate in M162 and remove in M168.",
       "motivation": "Legacy, obsolete, non-standard APIs removed from the W3C WebRTC specification in favor of track-based APIs; Blink is the only major engine implementing them.\n\nThe plan is to deprecate in M162 and remove in M165",
       "url": "https://chromestatus.com/feature/6096876330942464",
       "bug-url": "https://crbug.com/597651180",
@@ -28614,13 +28616,13 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-16 14:02:21.147210"
+        "when": "2026-12-18 13:20:59.593514"
       }
     },
     {
       "id": 5088814086356992,
       "name": "Deprecate and Remove RTCDataChannel.reliable",
-      "summary": "Deprecate and remove the legacy, non-standard RTCDataChannel.reliable attribute. This attribute is not part of the W3C WebRTC specification and is not implemented in Firefox or Safari. Removing it improves interoperability across browsers. Applications can check maxPacketLifeTime === null && maxRetransmits === null to determine whether a data channel is fully reliable.\n\nThe plan is to deprecate in 162 and remove in 165",
+      "summary": "Deprecate and remove the legacy, non-standard RTCDataChannel.reliable attribute. This attribute is not part of the W3C WebRTC specification and is not implemented in Firefox or Safari. Removing it improves interoperability across browsers. Applications can check maxPacketLifeTime === null && maxRetransmits === null to determine whether a data channel is fully reliable.\n\nThe plan is to deprecate in 162 and remove in 168",
       "motivation": "Legacy, obsolete, non-standard attribute not present in the W3C WebRTC specification; Blink is the only major engine implementing it.\nIts page load counter reports ~0.0004%.\nThe field can be easily polyfilled using two other standard fields ( maxPacketLifeTime and maxRetransmits).\n",
       "url": "https://chromestatus.com/feature/5088814086356992",
       "bug-url": "https://crbug.com/597640184",
@@ -28628,7 +28630,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-16 14:02:35.591299"
+        "when": "2026-12-17 10:19:55.608940"
       }
     },
     {
@@ -28642,7 +28644,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-14 18:00:42.243205"
+        "when": "2026-12-17 11:21:29.878590"
       }
     },
     {
@@ -28656,7 +28658,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-16 09:02:47.491734"
+        "when": "2026-12-17 11:25:49.714818"
       }
     },
     {
@@ -31317,7 +31319,7 @@
     {
       "id": 5117755740913664,
       "name": "WebMCP",
-      "summary": "WebMCP is a proposal for a web API that enables web pages to provide agent-specific paths in their UI. With WebMCP, agent-service interaction takes place via app-controlled UI, providing a shared context available to app, agent, and user.",
+      "summary": "WebMCP enables web pages to provide agent-specific paths directly within their UI. By routing agent-service interactions through app-controlled interfaces, it gives the app, agent, and user a shared context—making automated interactions more transparent and reliable. Developers use WebMCP to expose these structured interaction paths in their web applications.",
       "motivation": "The web platform's ubiquity and popularity have made it the world's gateway to information and capabilities. Its ability to support complex, interactive applications beyond static content, has empowered developers to build rich user experiences and applications. As AI agents become more prevalent, the potential for even greater user value is within reach.\n\nFor the Web to succeed, it needs to APIs to interact with Agents beyond UIs written for humans.",
       "url": "https://chromestatus.com/feature/5117755740913664",
       "bug-url": "https://crbug.com/445637567",
@@ -31326,8 +31328,8 @@
         "https://github.com/webmachinelearning/webmcp"
       ],
       "updated": {
-        "by": "fbeaufort@google.com",
-        "when": "2026-12-16 16:23:47.494841"
+        "by": "yhkumar@google.com",
+        "when": "2026-12-17 16:40:08.651255"
       }
     }
   ],
@@ -31685,9 +31687,9 @@
   "link-parameters": [
     {
       "id": 5095153430822912,
-      "name": "CSS Linked Parameters for External SVGs",
-      "summary": "External SVGs referenced by an element or a CSS image property cannot be styled by the page that references them. CSS Linked Parameters lets a page pass named CSS values into such an SVG, so one cached file can be reused with different themes.\n\nParameters are declared with 'param(<dashed-ident>, <declaration-value>?)' and supplied through either the new link-parameters CSS property, a link parameter directive in the URL, or a param() modifier in url(). The SVG reads each one as a custom environment variable through env(), which also provides a fallback when no value is passed.\n\n\nFor example, the page writes:\nimg { link-parameters: param(--color, green); }\n\nand the SVG writes:\ncircle { fill: env(--color, black); }\n\nThe circle is green when the page supplies --color, and black otherwise.",
-      "motivation": "External SVGs loaded by an element or referenced through a CSS image property cannot be styled by the page that references them, so adapting an icon to a site's theme is difficult.\n\nDevelopers work around this by inlining the SVG, which bloats the document and prevents independent caching. Another developer workaround creates a copy of the file per theme variant, which duplicates assets and cache entries for what is logically one image. Yet another developer workaround fetches and rewrites the SVG using JavaScript, which adds complexity and can be blocked by CSP.\n\nCSS Linked Parameters address these gaps: a single cached SVG file renders differently at each reference, driven by parameters the page provides.",
+      "name": "CSS link-parameters property for External SVGs",
+      "summary": "External SVGs referenced by an element or a CSS image property cannot be styled by the page that references them. CSS Linked Parameters lets a page pass named CSS values into such an SVG, so one cached file can be reused with different themes.\n\nParameters are declared with param(), as in param(--fill-color: green) or param(color: green), and supplied through the new link-parameters CSS property. The SVG reads a parameter with a <dashed-ident> name as a custom environment variable through env(), which also provides a fallback when no value is passed. Parameters named 'color' or 'accent-color' set those properties on the SVG's root element through the SVG UA stylesheet.\n\n\nFor example, the page writes:\nimg { link-parameters: param(color: green), param(--stroke-width: 4); }\nand the SVG writes:\ncircle { fill: currentColor; stroke: black; stroke-width: env(--stroke-width, 1); }\n\nThe circle is filled green because the SVG already uses currentColor. Its stroke is 4 wide when the page supplies --stroke-width, and 1 wide otherwise.",
+      "motivation": "External SVGs loaded by an element or referenced through a CSS image property cannot be styled by the page that references them, so adapting an icon to a site's theme is difficult.\n\nDevelopers work around this by inlining the SVG, which bloats the document and prevents independent caching. Another developer workaround creates a copy of the file per theme variant, which duplicates assets and cache entries for what is logically one image. Yet another developer workaround fetches and rewrites the SVG using JavaScript, which adds complexity and can be blocked by CSP.\n\nThe CSS link-parameters property addresses these gaps: a single cached SVG file renders differently at each reference, driven by parameters the page provides.",
       "url": "https://chromestatus.com/feature/5095153430822912",
       "bug-url": "https://issues.chromium.org/issues/41482962",
       "spec-link": "https://drafts.csswg.org/css-link-params",
@@ -31696,7 +31698,7 @@
       ],
       "updated": {
         "by": "rahsin@microsoft.com",
-        "when": "2026-10-03 03:20:09.999503"
+        "when": "2026-12-18 02:57:06.151849"
       }
     }
   ],
@@ -31871,7 +31873,7 @@
       ],
       "updated": {
         "by": "nrosenthal@chromium.org",
-        "when": "2026-12-16 14:05:27.891295"
+        "when": "2026-12-18 13:05:57.807455"
       }
     }
   ],
@@ -31892,7 +31894,7 @@
       ],
       "updated": {
         "by": "hiroshige@chromium.org",
-        "when": "2026-12-15 01:37:43.373831"
+        "when": "2026-12-18 09:42:46.922145"
       }
     }
   ],

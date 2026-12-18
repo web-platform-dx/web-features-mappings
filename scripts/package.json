@@ -3,14 +3,14 @@
   "name": "web-features-mappings",
   "description": "Maintain mapping files between web-features IDs and web platform-related data sources.",
   "devDependencies": {
-    "@ddbeck/mdn-content-inventory": "^0.2.20261216",
-    "@mdn/browser-compat-data": "^8.1.13",
+    "@ddbeck/mdn-content-inventory": "^0.2.20261218",
+    "@mdn/browser-compat-data": "^8.1.14",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "glob": "^15.0.5",
+    "glob": "^15.0.8",
     "js-yaml": "^5.6.0",
-    "web-features": "^3.50.0",
-    "web-specs": "^4.24.0"
+    "web-features": "^3.51.0",
+    "web-specs": "^4.24.1"
   },
   "scripts": {
     "bump": "npx --yes npm-check-updates -u && npm install",
