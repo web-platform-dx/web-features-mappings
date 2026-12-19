@@ -3,12 +3,12 @@
   "name": "web-features-mappings",
   "description": "Maintain mapping files between web-features IDs and web platform-related data sources.",
   "devDependencies": {
-    "@ddbeck/mdn-content-inventory": "^0.2.20261218",
+    "@ddbeck/mdn-content-inventory": "^0.2.20261219",
     "@mdn/browser-compat-data": "^8.1.14",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "glob": "^15.0.8",
-    "js-yaml": "^5.6.0",
+    "glob": "^15.0.9",
+    "js-yaml": "^5.6.1",
     "web-features": "^3.51.0",
     "web-specs": "^4.24.1"
   },

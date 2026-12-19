@@ -2438,6 +2438,11 @@
       "https://bugs.chromium.org/p/chromium/issues/detail?id=759665"
     ]
   },
+  "grid-lanes": {
+    "firefox": [
+      "https://bugzil.la/1981604"
+    ]
+  },
   "hanging-punctuation": {
     "chrome": [
       "https://crbug.com/41491716"
@@ -3448,9 +3453,6 @@
   "masonry": {
     "chrome": [
       "https://issues.chromium.org/issues/343257585"
-    ],
-    "firefox": [
-      "https://bugzil.la/1981604"
     ]
   },
   "matchmedia": {
@@ -3525,6 +3527,7 @@
   },
   "media-capture": {
     "chrome": [
+      "https://issues.chromium.org/issues/598566746",
       "https://bugs.chromium.org/p/chromium/issues/detail?id=927230",
       "https://crbug.com/854980",
       "http://crbug.com/924485",
@@ -5533,6 +5536,7 @@
   },
   "summarizer": {
     "chrome": [
+      "https://g-issues.chromium.org/issues/570825213",
       "http://crbug.com/486970516",
       "https://issues.chromium.org/issues/351744634"
     ]

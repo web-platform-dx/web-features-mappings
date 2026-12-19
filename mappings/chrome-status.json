@@ -5058,7 +5058,7 @@
       ],
       "updated": {
         "by": "blee@igalia.com",
-        "when": "2026-12-18 07:46:08.632726"
+        "when": "2026-12-18 14:33:10.403956"
       }
     },
     {
@@ -12480,7 +12480,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-18 13:21:38.207533"
+        "when": "2026-12-18 14:56:09.908188"
       }
     }
   ],
@@ -13539,6 +13539,22 @@
     }
   ],
   "media-capture": [
+    {
+      "id": 5981446469189632,
+      "name": "voiceIsolationEffort in MediaStreamTrackAudioStats",
+      "summary": "Exposes how much non-voice signal (such as background noise) voice isolation is removing from a getUserMedia() microphone track. The voiceIsolationEffort attribute of MediaStreamTrackAudioStats (track.stats) is a value from 0.0 to 1.0, and averageVoiceIsolationEffort, minimumVoiceIsolationEffort and maximumVoiceIsolationEffort summarize it since the last call to resetVoiceIsolationEffort(). All four are null when voice isolation is off or the browser can't measure what it removes. Applications can use them to show users that background noise is being suppressed, suggest a quieter place when suppression stays heavy, weight speech recognition confidence, and diagnose call audio problems.",
+      "motivation": "Applications can turn on voice isolation for a microphone track with the voiceIsolation constraint, but they can't tell how much non-voice signal the browser is removing. Without that, a calling, recording or dictation app can't show users that background noise is being filtered out, can't detect that the environment stays very noisy and suggest a quieter place, can't weight speech recognition confidence by how heavily the audio was processed, and can't tell a noisy room from a faulty microphone when diagnosing call audio problems.\n\nThe only workaround today is to capture a second, unprocessed track and compare it with the processed one. That doubles capture and processing, and the difference mixes voice isolation with echo cancellation and gain control. The browser's voice isolation already knows how much it removes, so voiceIsolationEffort exposes that on MediaStreamTrackAudioStats.\n\nExplainer: https://github.com/explainers-by-googlers/voice-isolation-effort",
+      "url": "https://chromestatus.com/feature/5981446469189632",
+      "bug-url": "https://issues.chromium.org/issues/598566746",
+      "spec-link": "https://w3c.github.io/mediacapture-extensions/#dom-mediastreamtrackaudiostats-voiceisolationeffort",
+      "explainer-links": [
+        "https://github.com/explainers-by-googlers/voice-isolation-effort"
+      ],
+      "updated": {
+        "by": "olka@chromium.org",
+        "when": "2026-12-18 20:22:54.099830"
+      }
+    },
     {
       "id": 5585747985563648,
       "name": "echoCancellationMode for getUserMedia()",
@@ -22744,6 +22760,20 @@
   ],
   "summarizer": [
     {
+      "id": 5189818162741248,
+      "name": "Writing Assistance APIs Context Usage",
+      "summary": "Adds contextUsage, contextWindow, and measureContextUsage() to the Writing Assistance APIs (Summarizer [https://chromestatus.com/feature/5193953788559360], Writer, and Rewriter) to align token and context window accounting with the Prompt API (LanguageModel)",
+      "motivation": "Following W3C TAG feedback (https://github.com/w3ctag/design-reviews/issues/1093), the Prompt API renamed its context accounting surface to contextUsage, contextWindow, and measureContextUsage(). The Writing Assistance APIs (Summarizer, Writer, and Rewriter) currently expose only inputQuota and measureInputUsage(), leaving two gaps:\n\n1. Inconsistent naming and mental model across Built-in AI APIs (inputQuota/measureInputUsage() vs. contextWindow/contextUsage/measureContextUsage()).\n2. No visibility into creation-time context overhead: developers cannot inspect how much of the context window was consumed by system instructions and sharedContext at create() time, nor measure the incremental cost of a single call separately from fixed session overhead.\n\nExposing contextUsage, contextWindow, and measureContextUsage() behind a DevTrial flag lets developers test the aligned surface and provide feedback on its coexistence with legacy inputQuota and measureInputUsage().\n",
+      "url": "https://chromestatus.com/feature/5189818162741248",
+      "bug-url": "https://g-issues.chromium.org/issues/570825213",
+      "spec-link": "https://webmachinelearning.github.io/writing-assistance-apis/#the-summarizer-class",
+      "explainer-links": [],
+      "updated": {
+        "by": "jingyun@google.com",
+        "when": "2026-12-18 21:31:11.241149"
+      }
+    },
+    {
       "id": 5165424388997120,
       "name": "Summarizer API on Android",
       "summary": "Exposes the Summarizer JavaScript Web APIs on Chrome for Android (Clank). This allows web applications to generate summaries from text like articles and conversations locally on mobile devices using fast, privacy-preserving, and offline-capable on-device machine learning models without relying on cloud endpoints or increasing site download size.",
@@ -24340,7 +24370,7 @@
       ],
       "updated": {
         "by": "miketaylr@chromium.org",
-        "when": "2026-12-17 19:53:16.316777"
+        "when": "2026-12-19 01:36:24.115878"
       }
     },
     {
@@ -28602,13 +28632,13 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-18 09:38:15.335404"
+        "when": "2026-12-18 17:54:17.359763"
       }
     },
     {
       "id": 6096876330942464,
       "name": "Deprecate and remove RTCPeerConnection.removeStream() and onremovestream",
-      "summary": "Deprecate and remove the legacy, non-standard RTCPeerConnection.removeStream() method and onremovestream event handler (along with the removestream event). These stream-based APIs were removed from the W3C WebRTC specification in favor of track-based APIs and are not implemented in Firefox or Safari. Removing them improves interoperability across browsers. Applications should use RTCPeerConnection.removeTrack() instead of removeStream(), and MediaStream's removetrack event (with RTCPeerConnection.ontrack) instead of onremovestream.\n\nThe plan is to deprecate in M162 and remove in M168.",
+      "summary": "Deprecate and remove the legacy, non-standard RTCPeerConnection.removeStream() method and onremovestream event handler (along with the removestream event). These stream-based APIs were removed from the W3C WebRTC specification in favor of track-based APIs and are not implemented in Firefox or Safari. Removing them improves interoperability across browsers. Applications should use RTCPeerConnection.removeTrack() instead of removeStream(), and MediaStream's removetrack event (with RTCPeerConnection.ontrack) instead of onremovestream.\nSee https://developer.mozilla.org/en-US/docs/Web/API/RTCPeerConnection/removeTrack and https://developer.mozilla.org/en-US/docs/Web/API/MediaStream/removetrack_event\n\nThe plan is to deprecate in M162 and remove in M168.",
       "motivation": "Legacy, obsolete, non-standard APIs removed from the W3C WebRTC specification in favor of track-based APIs; Blink is the only major engine implementing them.\n\nThe plan is to deprecate in M162 and remove in M165",
       "url": "https://chromestatus.com/feature/6096876330942464",
       "bug-url": "https://crbug.com/597651180",
@@ -28616,13 +28646,13 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-18 13:20:59.593514"
+        "when": "2026-12-18 16:11:01.956045"
       }
     },
     {
       "id": 5088814086356992,
       "name": "Deprecate and Remove RTCDataChannel.reliable",
-      "summary": "Deprecate and remove the legacy, non-standard RTCDataChannel.reliable attribute. This attribute is not part of the W3C WebRTC specification and is not implemented in Firefox or Safari. Removing it improves interoperability across browsers. Applications can check maxPacketLifeTime === null && maxRetransmits === null to determine whether a data channel is fully reliable.\n\nThe plan is to deprecate in 162 and remove in 168",
+      "summary": "Deprecate and remove the legacy, non-standard RTCDataChannel.reliable attribute. This attribute is not part of the W3C WebRTC specification and is not implemented in Firefox or Safari. Removing it improves interoperability across browsers. Applications can check maxPacketLifeTime === null && maxRetransmits === null to determine whether a data channel is fully reliable. See  https://developer.mozilla.org/en-US/docs/Web/API/RTCDataChannel/maxPacketLifeTime and https://developer.mozilla.org/en-US/docs/Web/API/RTCDataChannel/maxRetransmits.\n\nThe plan is to deprecate in 162 and remove in 168",
       "motivation": "Legacy, obsolete, non-standard attribute not present in the W3C WebRTC specification; Blink is the only major engine implementing it.\nIts page load counter reports ~0.0004%.\nThe field can be easily polyfilled using two other standard fields ( maxPacketLifeTime and maxRetransmits).\n",
       "url": "https://chromestatus.com/feature/5088814086356992",
       "bug-url": "https://crbug.com/597640184",
@@ -28630,7 +28660,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-17 10:19:55.608940"
+        "when": "2026-12-18 16:11:10.421897"
       }
     },
     {
@@ -28644,7 +28674,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-17 11:21:29.878590"
+        "when": "2026-12-18 14:48:40.865329"
       }
     },
     {
@@ -28658,7 +28688,7 @@
       "explainer-links": [],
       "updated": {
         "by": "guidou@google.com",
-        "when": "2026-12-17 11:25:49.714818"
+        "when": "2026-12-18 15:11:16.911150"
       }
     },
     {
@@ -31698,7 +31728,7 @@
       ],
       "updated": {
         "by": "rahsin@microsoft.com",
-        "when": "2026-12-18 02:57:06.151849"
+        "when": "2026-12-18 23:30:08.495299"
       }
     }
   ],
