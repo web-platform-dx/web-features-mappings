@@ -9483,8 +9483,8 @@
         "https://github.com/explainers-by-googlers/approximate-geolocation/blob/main/README.md"
       ],
       "updated": {
-        "by": "antoniosartori@google.com",
-        "when": "2026-10-12 09:18:20.283796"
+        "by": "alvinji@google.com",
+        "when": "2026-12-21 18:32:54.336094"
       }
     },
     {
@@ -12480,7 +12480,7 @@
       ],
       "updated": {
         "by": "abotella@igalia.com",
-        "when": "2026-12-21 09:41:54.412850"
+        "when": "2026-12-21 20:01:06.939715"
       }
     }
   ],
@@ -13552,7 +13552,7 @@
       ],
       "updated": {
         "by": "olka@chromium.org",
-        "when": "2026-12-21 15:38:15.429400"
+        "when": "2026-12-22 08:42:52.650678"
       }
     },
     {
@@ -15056,7 +15056,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-14 10:11:53.437838"
+        "when": "2026-12-21 16:39:47.551781"
       }
     },
     {
@@ -22762,15 +22762,15 @@
     {
       "id": 5189818162741248,
       "name": "Writing Assistance APIs Context Usage",
-      "summary": "Adds contextUsage, contextWindow, and measureContextUsage() to the Writing Assistance APIs (Summarizer [https://chromestatus.com/feature/5193953788559360], Writer, and Rewriter) to align token and context window accounting with the Prompt API (LanguageModel)",
-      "motivation": "Following W3C TAG feedback (https://github.com/w3ctag/design-reviews/issues/1093), the Prompt API renamed its context accounting surface to contextUsage, contextWindow, and measureContextUsage(). The Writing Assistance APIs (Summarizer, Writer, and Rewriter) currently expose only inputQuota and measureInputUsage(), leaving two gaps:\n\n1. Inconsistent naming and mental model across Built-in AI APIs (inputQuota/measureInputUsage() vs. contextWindow/contextUsage/measureContextUsage()).\n2. No visibility into creation-time context overhead: developers cannot inspect how much of the context window was consumed by system instructions and sharedContext at create() time, nor measure the incremental cost of a single call separately from fixed session overhead.\n\nExposing contextUsage, contextWindow, and measureContextUsage() behind a DevTrial flag lets developers test the aligned surface and provide feedback on its coexistence with legacy inputQuota and measureInputUsage().\n",
+      "summary": "Adds contextUsage, contextWindow, and measureContextUsage() to the Summarizer API (https://chromestatus.com/feature/5193953788559360) to align token and context window accounting with the Prompt API (LanguageModel)",
+      "motivation": "Following W3C TAG feedback (https://github.com/w3ctag/design-reviews/issues/1093), the Prompt API renamed its context accounting surface to contextUsage, contextWindow, and measureContextUsage(). The Summarizer API currently expose only inputQuota and measureInputUsage(), leaving two gaps:\n\n1. Inconsistent naming and mental model across Built-in AI APIs (inputQuota/measureInputUsage() vs. contextWindow/contextUsage/measureContextUsage()).\n2. No visibility into creation-time context overhead: developers cannot inspect how much of the context window was consumed by system instructions and sharedContext at create() time, nor measure the incremental cost of a single call separately from fixed session overhead.\n\nExposing contextUsage, contextWindow, and measureContextUsage() behind a DevTrial flag lets developers test the aligned surface and provide feedback on its coexistence with legacy inputQuota and measureInputUsage().\n",
       "url": "https://chromestatus.com/feature/5189818162741248",
       "bug-url": "https://g-issues.chromium.org/issues/570825213",
       "spec-link": "https://webmachinelearning.github.io/writing-assistance-apis/#the-summarizer-class",
       "explainer-links": [],
       "updated": {
         "by": "jingyun@google.com",
-        "when": "2026-12-18 21:31:11.241149"
+        "when": "2026-12-21 22:27:56.181267"
       }
     },
     {
@@ -31534,8 +31534,8 @@
         "https://github.com/webmachinelearning/translation-api"
       ],
       "updated": {
-        "by": "siobhankeating@google.com",
-        "when": "2026-12-09 15:45:11.881799"
+        "by": "jaeone@google.com",
+        "when": "2026-12-22 04:56:27.617034"
       }
     }
   ],
