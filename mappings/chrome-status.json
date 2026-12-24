@@ -31349,17 +31349,17 @@
     {
       "id": 5117755740913664,
       "name": "WebMCP",
-      "summary": "WebMCP enables web pages to provide agent-specific paths directly within their UI. By routing agent-service interactions through app-controlled interfaces, it gives the app, agent, and user a shared context—making automated interactions more transparent and reliable. Developers use WebMCP to expose these structured interaction paths in their web applications.",
-      "motivation": "The web platform's ubiquity and popularity have made it the world's gateway to information and capabilities. Its ability to support complex, interactive applications beyond static content, has empowered developers to build rich user experiences and applications. As AI agents become more prevalent, the potential for even greater user value is within reach.\n\nFor the Web to succeed, it needs to APIs to interact with Agents beyond UIs written for humans.",
+      "summary": "WebMCP lets web pages expose functionality via \"tools\" with natural language metadata to agents. By exposing explicit, AI-targeted pathways to interact with a site, this API gives the site more control when an agent actuates it than it otherwise would have if the agent resorted to computer use tactics. Additionally, experimentation with WebMCP has been shown to greatly improve speed, token efficiency, and reliability of agentic interactions on the web.\n\nThis API also lets pages expose generic tools—those without natural language metadata, and not designed strictly for AI agents—to other documents in their browsing context group, serving as a generic function calling primitive with native serialization and Promise semantics.",
+      "motivation": "The web platform's ubiquity and popularity have made it the world's gateway to information and capabilities. Its ability to support complex, interactive applications has empowered developers to build rich user experiences. As AI agents become more prevalent, the potential for even greater user value is within reach.\n\nFor the Web to succeed, it needs APIs to facilitate interactions with AI agents to complement UIs written for humans.",
       "url": "https://chromestatus.com/feature/5117755740913664",
       "bug-url": "https://crbug.com/445637567",
       "spec-link": "https://webmachinelearning.github.io/webmcp",
       "explainer-links": [
-        "https://github.com/webmachinelearning/webmcp"
+        "https://github.com/webmachinelearning/webmcp/blob/main/README.md"
       ],
       "updated": {
-        "by": "yhkumar@google.com",
-        "when": "2026-12-21 15:01:48.814105"
+        "by": "dom@chromium.org",
+        "when": "2026-12-23 21:55:21.435455"
       }
     }
   ],
