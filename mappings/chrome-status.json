@@ -14504,7 +14504,7 @@
       "id": 5155277698629632,
       "name": "Update text selection before dispatching click inside selected text",
       "summary": "Chrome updates the selection before dispatching click when a user clicks inside selected text without dragging. A click handler can read the new caret position or insert text there with setRangeText(). Canceling mouseup still preserves the selection.",
-      "motivation": "A masked input may need to move the caret to the next editable character when a user clicks inside a selection. In Chrome its click handler still sees the old range. The Inputmask reporter confirmed that delaying the handler with a timer worked around the problem (https://github.com/RobinHerbots/Inputmask/issues/1218).\n\nThe difference also affects edits. Select 12345678, click between 4 and 5 and call setRangeText(\"X\") in the click handler. Chrome replaces all eight digits with X. Firefox inserts X at the caret, producing 1234X5678. The prototype lets the handler use that caret immediately while preserving the opportunity to cancel mouseup.\n\nThe UI Events Algorithms draft describes mouseup and click dispatch but leaves the timing of this selection update unspecified. The prototype will help evaluate compatibility and inform a separate Intent to Ship. Feedback on sites that rely on the old range during click would be especially useful.",
+      "motivation": "A masked input may need to move the caret to the next editable character when a user clicks inside a selection. In Chrome its click handler still sees the old range. The Inputmask reporter confirmed that delaying the handler with a timer worked around the problem (https://github.com/RobinHerbots/Inputmask/issues/1218).\n\nThe difference also affects edits. Select 12345678, click between 4 and 5 and call setRangeText(\"X\") in the click handler. Chrome replaces all eight digits with X. Firefox inserts X at the caret, producing 1234X5678. The prototype lets the handler use that caret immediately while preserving the opportunity to cancel mouseup.\n\nThe UI Events Algorithms draft describes mouseup and click dispatch but leaves the timing of this selection update unspecified; the ordering is tracked in https://github.com/w3c/selection-api/issues/90. This change aligns Chrome with Firefox, and testing of the flagged prototype found no compatibility regressions.",
       "url": "https://chromestatus.com/feature/5155277698629632",
       "bug-url": "https://issues.chromium.org/issues/40686462",
       "spec-link": "https://w3c.github.io/uievents/event-algo.html#handle-native-mouse-up",
@@ -14514,7 +14514,7 @@
       ],
       "updated": {
         "by": "roshan@chromium.org",
-        "when": "2026-12-23 06:57:40.851434"
+        "when": "2027-01-02 06:30:40.867379"
       }
     },
     {

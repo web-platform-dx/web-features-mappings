@@ -361,6 +361,12 @@
       "url": "https://github.com/web-platform-dx/developer-signals/issues/925#issuecomment-6492534310"
     }
   ],
+  "interactivity": [
+    {
+      "description": "Drop focus use css\n.el:focus{interactivity:inert;}",
+      "url": "https://github.com/web-platform-dx/developer-signals/issues/305#issuecomment-8303128546"
+    }
+  ],
   "interest-invokers": [
     {
       "description": "tooltips",
